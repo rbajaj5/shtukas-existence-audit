@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**The isolated proof passed an independent check.** Nanoda accepted the original export’s existence subterm and its prerequisites with only propext, Classical.choice and Quot.sound allowed. Lean 4.34.1 has rebuilt the lower bound, the Liouville implication, the heights and arithmetic existence locally. The separate source check of the final Frobenius step is still in progress.
+**The original source build and the isolated replay passed.** Lean 4.34.1 compiled the three roots and all their project imports, a total of 1,707 modules. Nanoda accepted the isolated proof in the MIT export with only propext, Classical.choice and Quot.sound permitted. The additional source-level checks of the composition and the preserved data are running.
 
 ## What the theorem says
 
@@ -25,7 +25,7 @@ The [source](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Source
 
 ## Independent checks and limits
 
-An [explicit construction](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Flat.md) gives $J=D$ at every size, hence $\delta<1$. At $C=0$ even zero terms suffice. For $C,N\ge3$ and a common split, packing column sums gives $J\ge D/((C+5)N+3)$. Two opposite extreme splits defeat that particular rank argument. The full mixed-split theorem, realization of the height models, compactness and base change rely on the released formal results. This is not an independent paper proof of those constructions.
+An [explicit construction](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Flat.md) gives $J=D$ at every size, hence $\delta<1$. At $C=0$ even zero terms suffice. For $C,N\ge3$ and a common split, packing column sums gives $J\ge D/((C+5)N+3)$. A Hamming-distance refinement gives $J\ge D/(128((C+5)N+2))$ for a common split even at $C=1,2$ and $N\ge4$. Two opposite extreme splits defeat that particular rank argument. The full mixed-split theorem, realization of the height models, compactness and base change rely on the released formal results. This is not an independent paper proof of those constructions.
 
 The [comparison](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/COMPARISON.md) gives an exact (A5) identity. For the row $[1\mid p^j-1]$ the entropy objective increases by $\ln(p^j/(p^j-1))$ between dimensions zero and $p^{-j}$. Summing recovers the local information factor. The corresponding finite Witt carry vanishes at odd primes. Two independent fair bits have indicator quantile pairing $\ln 2$ and zero mutual information. Over $\mathbb F_4$ a line can have image dimensions 0 and 1 before and after twisting. The Gaussian-prime unit-root refinement translates into a block of Teichmüller digits, tested in 18 cases.
 
