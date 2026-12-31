@@ -78,3 +78,15 @@ The old [build log](https://math.mit.edu/~drew/alpoge-anon-claude/release/projec
 The final build of `+P.M91195` succeeded after 9,265 Lake jobs including cached dependencies. Its local import closure has 342 project modules. The log is cumulative over incremental attempts, including earlier work toward the three roots. There are linter and exponent-evaluation warnings. The warning about an expression exceeding the evaluation threshold concerns simplification, and the file completed successfully. The command `import all P.M91195` in [Bound.lean](Bound.lean) makes the opaque proof body available for printing.
 
 The displayed term uses the two consequences of failure and the incompatibility lemma exactly as in the source. Lean also checked the conclusion after unfolding the quantifiers in `w026558`. All five printed axiom reports, including the expanded check and the three underlying lemmas, contain only `propext`, `Classical.choice` and `Quot.sound`. This confirms the release's formal claim. The independent rank argument in [Flat.md](Flat.md) covers common splits. Its separate bounds for two cuts do not prove the mixed-split result.
+
+### Memory-conscious order for the same build
+
+To avoid loading the private Mathlib environment simultaneously with the modular imports, the local build split project 13 into two passes after the lower bound. With the same package overrides described above, the first pass finishes the modular prerequisites. The second brings in 26 remaining files with older-style imports, including the two final wrappers. No source rewriting is needed. The two commands below can also be run without `--packages=local.json` on a standard checkout.
+
+```bash
+LEAN_NUM_THREADS=5 lake --packages=local.json build +P.M29992 +P.M35449 +P.M44660 +P.M51285 +P.M52671 +P.M61107 +P.M65033 +P.M71008
+LEAN_NUM_THREADS=1 lake --packages=local.json build +P.M14770 +P.M27266 +P.M30167
+LEAN_NUM_THREADS=1 lake --packages=local.json env lean "$AUDIT/Audit.lean"
+```
+
+The local disk budget required removing completed `.setup.json` inputs under the project's `.lake/build/ir` tree after their corresponding Lake traces had been written. They are regenerated as needed. The public [inventory](compiled.tsv) reports hashes of the compiled modules separately from the [source hashes](modules.tsv).
