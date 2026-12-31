@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**The original source build and the isolated replay passed.** Lean 4.34.1 compiled the three roots and all their project imports, a total of 1,707 modules. Nanoda accepted the isolated proof in the MIT export with only propext, Classical.choice and Quot.sound permitted. The additional source-level checks of the composition and the preserved data are running.
+**Lean 4.34.1 accepted the numerical existence proof.** I checked all 14 original archive hashes and rebuilt the 1,707 project modules imported by the three existence roots. The [original proof and expanded composition](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/audit.log) both use only `propext`, `Classical.choice` and `Quot.sound`. A separate Nanoda replay accepted 98,373 declarations from the MIT export, including the isolated proof under an audit name. The rebuild covers existence. MIT's full-project run remains external evidence.
 
 ## What the theorem says
 
@@ -19,13 +19,13 @@ The [source](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Source
 
 ## Which steps depend on which
 
-* Strict four-point separation leads to a comparison flat. `Flat.v951689` gives a pointwise homogeneous minorant preserving comparison in one direction. The two implications called `w549186` start from comparison and from the lower bound respectively. An [extra Lean check](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/FlatCheck.lean) retains the precise family in which the flat is minimal.
+* Strict four-point separation leads to a comparison flat (`w873584`). `Flat.v951689` gives a pointwise homogeneous minorant preserving comparison in one direction. The two implications called `w549186` start from comparison and from the lower bound respectively. An [extra Lean check](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/FlatCheck.lean) retains the precise family in which the flat is minimal.
 * The [proof graph](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Export.md) places the support integral in the height construction. Both height branches use the nonempty identity. M03774 and M11587 give separate extensions to all finite label sets. Neither the integral definition nor those identities are dependencies of the comparison or Liouville implications.
-* `v452872` supplies a binary model with a common family of local heights. `w811547` promotes a model to an arithmetic object. `w487609` concludes by replacing its reductions. Frobenius preserves the **dimensions** of all matrix images over the algebraic closure for the replacement. No inequality between old and new reductions follows. The conclusion is numerical. A geometric realization and uniqueness remain separate questions.
+* `v452872` supplies a binary model with a common family of local heights. `w811547` promotes a model to an arithmetic object. `w487609` concludes by replacing its reductions. Frobenius preserves the **dimensions** of all matrix images over the algebraic closure for the replacement. The proof does not establish that the replacement differs from the original. The conclusion is numerical. A geometric realization and uniqueness remain separate questions.
 
 ## Independent checks and limits
 
-An [explicit construction](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Flat.md) gives $J=D$ at every size, hence $\delta<1$. At $C=0$ even zero terms suffice. For $C,N\ge3$ and a common split, packing column sums gives $J\ge D/((C+5)N+3)$. A Hamming-distance refinement gives $J\ge D/(128((C+5)N+2))$ for a common split even at $C=1,2$ and $N\ge4$. Two opposite extreme splits defeat that particular rank argument. The full mixed-split theorem, realization of the height models, compactness and base change rely on the released formal results. This is not an independent paper proof of those constructions.
+An [explicit construction](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/Flat.md) gives $J=D$ at every size, hence $\delta<1$. At $C=0$ even zero terms suffice. For $C,N\ge3$ and a common split, packing column sums gives $J\ge D/((C+5)N+3)$. A Hamming-distance refinement gives $J\ge D/(128((C+5)N+2))$ for a common split even at $C=1,2$ and $N\ge4$. Two opposite extreme splits defeat that particular rank argument. The full mixed-split theorem, realization of the height models, compactness and base change rely on the released formal results. An independent mathematical proof of those constructions is outside the checks completed here.
 
 The [comparison](https://github.com/rbajaj5/shtukas-existence-audit/blob/main/COMPARISON.md) gives an exact (A5) identity. For the row $[1\mid p^j-1]$ the entropy objective increases by $\ln(p^j/(p^j-1))$ between dimensions zero and $p^{-j}$. Summing recovers the local information factor. The corresponding finite Witt carry vanishes at odd primes. Two independent fair bits have indicator quantile pairing $\ln 2$ and zero mutual information. Over $\mathbb F_4$ a line can have image dimensions 0 and 1 before and after twisting. The Gaussian-prime unit-root refinement translates into a block of Teichmüller digits, tested in 18 cases.
 

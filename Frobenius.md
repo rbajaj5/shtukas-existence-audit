@@ -43,3 +43,13 @@ This proves the logical form “for every arithmetic object there is a replaceme
 The exact proof supplied in M30189 lines 22–23 uses `w487609 (G.w148654.elim w811547)`. Its three inputs account for the [export closure](Export.md). M70586 lines 57 onward takes the resulting proposition as its first hypothesis and then takes several other arguments. No part of this audit promotes those later applications to an independent mathematical proof. Identifying the numerical structure with a particular geometric object would require further work beyond these field checks.
 
 **A limit on the prose conclusion.** The comment on p. 54, question (2), suggests that replacement shows nonuniqueness. The displayed construction has no inequality or nonisomorphism conclusion. In a singleton class with a good reduction, the identity operation already satisfies the logical replacement statement. That is a countermodel to the inference from replacement alone, not a model of the arithmetic axioms. Multiple inequivalent realizations would need a separate argument.
+
+## Result of the source check
+
+[Audit.lean](Audit.lean) ran against the three original source roots. [Lean's output](audit.log) prints the two terms and the definition of the replacement. The following facts were checked locally.
+
+* `frobenius_test` unfolds the all-matrix equality by definitional equality. The quantified matrices have entries in the algebraic closure and the map on each entry is the prime power.
+* `preserved` and `replacement` retain the rational object, all prime models, specialization and the actions at the primes. Ordinary equality works after reducing the explicit replacement. Heterogeneous equality lets the existential version compare fields whose types depend on the chosen object. The proofs reduce to reflexivity on those fields. The remaining laws in (A1)–(A5) are propositions.
+* `exists_expanded` starts at the original lower bound and composes the comparison, Liouville, binary and arithmetic implications. `exists_original` uses the exact argument of the later consumer. Both produce the same proposition. Neither statement assumes the conclusion of that consumer.
+
+All 30 final axiom queries returned exactly `propext`, `Classical.choice` and `Quot.sound`. This verifies the types and the compositions. The mathematical review above still relies on the imported construction of base change and its regular-representation identity.

@@ -1,0 +1,121 @@
+theorem w357961.v810778.w423685 : w026558 :=
+Classical.byContradiction fun h => v810778.v211985 (v816579.w091369 h) (v816579.w761452 h)
+@[reducible] def w357961.w873584 : Prop :=
+w303269 w724855.v233276
+def w357961.w303269 : w724855 → Prop :=
+fun O => ∃ F, F.v974137 O
+w357961.Flat.v951689 (F : Flat) : ∃ G, G.w735106 ∧ G.w098372 F.tov412880 ∧ ∀ (O : w724855), F.v974137 O → G.v974137 O
+structure w357961.w039973 : Type 1
+number of parameters: 0
+fields:
+  w357961.w039973.K : Set Flat
+  w357961.w039973.closed : IsClosed self.K
+  w357961.w039973.w475112 : ∀ G ∈ self.K, G.w735106
+  w357961.w039973.F : Flat
+  w357961.w039973.mem : self.F ∈ self.K
+  w357961.w039973.minimal : ∀ G ∈ self.K, G.w098372 self.F.tov412880 → G = self.F
+  w357961.w039973.liouville : ∀ (L : List (w048932 v297605)) (δ κ : ℝ),
+      (∀ l ∈ L, ∀ (v : l.V), ‖l.y v‖ ≤ 1) →
+        0 < δ →
+          0 < κ →
+            ∃ C,
+              ∀ (x : w048932 v297605) (N v s H : ℝ) (S : Finset ℕ),
+                Integral x.T →
+                  x.T ≠ 0 →
+                    (∀ (u : x.V), ‖x.y u‖ ≤ 1) →
+                      1 ≤ N →
+                        x.w185712 N →
+                          (∀ p ∈ S, Nat.Prime p) →
+                            (∀ G ∈ self.K, (∀ l ∈ L, G.val l ≤ self.F.val l + δ) → v ≤ G.val x) →
+                              self.F.w684939 x S s H (C * N) → v - κ * N ≤ max s 0
+constructor:
+  w357961.w039973.mk (K : Set Flat) (closed : IsClosed K) (w475112 : ∀ G ∈ K, G.w735106) (F : Flat) (mem : F ∈ K)
+    (minimal : ∀ G ∈ K, G.w098372 F.tov412880 → G = F)
+    (liouville :
+      ∀ (L : List (w048932 v297605)) (δ κ : ℝ),
+        (∀ l ∈ L, ∀ (v : l.V), ‖l.y v‖ ≤ 1) →
+          0 < δ →
+            0 < κ →
+              ∃ C,
+                ∀ (x : w048932 v297605) (N v s H : ℝ) (S : Finset ℕ),
+                  Integral x.T →
+                    x.T ≠ 0 →
+                      (∀ (u : x.V), ‖x.y u‖ ≤ 1) →
+                        1 ≤ N →
+                          x.w185712 N →
+                            (∀ p ∈ S, Nat.Prime p) →
+                              (∀ G ∈ K, (∀ l ∈ L, G.val l ≤ F.val l + δ) → v ≤ G.val x) →
+                                F.w684939 x S s H (C * N) → v - κ * N ≤ max s 0) :
+    w039973
+w357961.w303269.w549186 (h : w873584) : Nonempty w039973
+theorem w357961.w026558.w549186 : w026558 → Nonempty w039973 :=
+fun h => w303269.w549186 (w219943.w284285 (w026558.w481863 h))
+theorem w357961.v174784.v452872 : ∀ (C : w039973), w016441 :=
+fun C =>
+  match v174784.w786512 C.F (C.w475112 C.F C.mem) with
+  | Nonempty.intro Z => v174784.w666273 C Z
+theorem w439130.G.w148654 : w016441 :=
+match w026558.w549186 v810778.w423685 with
+| Nonempty.intro c => v174784.v452872 c
+theorem w357961.w811547 : ∀ (m : v827334), Nonempty v746865 :=
+fun m =>
+  match w915910.w347637 m.w879574 with
+  | Nonempty.intro m' =>
+    match w915910.w457598 m' with
+    | Nonempty.intro P =>
+      match w722610.w912216 P with
+      | Nonempty.intro Z => v359527.w606551 Z
+def w439130.w906888.w347031 : v746865 → Prop :=
+fun A =>
+  ∀ (P : Nat.Primes) {ι κ : Type} [inst : Fintype ι] [inst_1 : Fintype κ] (t : Matrix κ ι (w637941 P)) (S : A.M.Sub ι),
+    w322504.w553964 (v747052.Sub.map (t.map fun x => x ^ ↑P) ((A.red P) S)) =
+      w322504.w553964 (v747052.Sub.map t ((A.red P) S))
+def w357961.v746865.w905805 : v746865 → v746865 :=
+fun A =>
+  { tow058570 := A.tow058570, prod := ⋯, dense := ⋯, pl := A.pl, w174101 := ⋯, w282760 := ⋯, w199037 := A.w199037,
+    w922226 := ⋯, w087250 := ⋯, w789482 := ⋯, w373948 := ⋯, w536965 := ⋯, w167406 := A.w167406, w378212 := ⋯,
+    w626813 := ⋯, res := fun P => (w656312 A P).res, red := fun P {ι} [Fintype ι] => (w656312 A P).red, w884336 := ⋯,
+    w391139 := ⋯, w009409 := ⋯, w099784 := ⋯, w738573 := ⋯ }
+theorem w439130.w906888.w391135 : ∀ (A : v746865), w347031 A.w905805 :=
+fun A P x x_1 x_2 x_3 t S => Exists.choose_spec (w928681 A P) t S
+theorem w439130.w906888.w487609 : w963912 :=
+fun x =>
+  match x with
+  | Nonempty.intro A => Exists.intro A.w905805 (w391135 A)
+theorem ExistenceAudit.replacement : ∀ (A : v746865),
+  ∃ B, w347031 B ∧ B.tow058570 = A.tow058570 ∧ B.pl ≍ A.pl ∧ B.w199037 ≍ A.w199037 ∧ B.w167406 ≍ A.w167406 :=
+fun A => Exists.intro A.w905805 ⟨w391135 A, ⟨rfl, ⟨HEq.rfl, ⟨HEq.rfl, HEq.rfl⟩⟩⟩⟩
+theorem ExistenceAudit.exists_expanded : ∃ A, w347031 A :=
+w487609 arithmetic
+theorem ExistenceAudit.exists_original : ∃ A, w347031 A :=
+w487609 (Nonempty.elim w439130.G.w148654 w811547)
+'w357961.v816579.w091369' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v816579.w761452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v810778.v211985' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v810778.w423685' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w026558.w481863' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w219943.w284285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.Flat.v951689' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w303269.w549186' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w026558.w549186' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v174784.w786512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v174784.w994856' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v174784.w666273' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v174784.v452872' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.G.w148654' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w811547' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.w906888.w455497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.w906888.w074383' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.w906888.w928681' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v746865.w905805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.w906888.w391135' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w439130.w906888.w487609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.frobenius_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.exists_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExistenceAudit.exists_original' depends on axioms: [propext, Classical.choice, Quot.sound]

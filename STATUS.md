@@ -1,6 +1,6 @@
 # Local verification status
 
-2026-12-31 22:31 UTC
+2026-12-31 22:32 UTC
 
 **1707 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
@@ -27,7 +27,7 @@ The [simultaneous height check](HeightsCheck.lean) passed, including the constru
 
 [Arithmetic existence](ArithmeticCheck.lean) passed without the replacement step. See [the original construction and axiom output](arithmetic.log).
 
-The three existence roots built. The additional Audit.lean run is pending.
+The three existence roots built. The [two Lean compositions](Audit.lean) and preservation tests passed. See the [local report](audit.log).
 
 Build logs emitted 0 error lines. Early attempts were interrupted during memory pressure and restarted incrementally. The count only covers emitted diagnostics.
 
