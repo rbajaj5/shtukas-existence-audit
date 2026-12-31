@@ -1,6 +1,6 @@
 # Local verification status
 
-2026-12-31 21:04 UTC
+2026-12-31 21:09 UTC
 
 **1697 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
@@ -38,3 +38,5 @@ Build logs emitted 0 error lines. Early attempts were interrupted during memory 
 The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. Nanoda [rechecked all 98,372 declarations](nanoda.log) in this selection locally. It exited 0 with only propext, Classical.choice and Quot.sound permitted. A [second run](existence.log) also exited 0. It verified 98,373 declarations including the isolated existence proof. The proof and its type were both pulled from the original export.
 
 [Audit and dependency graph](README.md) · [Independent MIT records for the original release](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html)
+
+Lake has prepared inputs for P.M98778. They count as completed only after the compiled output and trace are both present.
