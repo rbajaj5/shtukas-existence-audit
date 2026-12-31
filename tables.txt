@@ -1,0 +1,7 @@
+N=0, D=1: checked 1 terms over 1 inputs, 1 nonzero values, all correct.
+N=1, D=2: checked 2 terms over 16 inputs, 4 nonzero values, all correct.
+N=2, D=4: checked 4 terms over 256 inputs, 16 nonzero values, all correct.
+N=3, D=8: checked 8 terms over 4096 inputs, 64 nonzero values, all correct.
+N=4, D=16: checked 16 terms over 65536 inputs, 256 nonzero values, all correct.
+N=5, D=32: checked 32 terms over 1048576 inputs, 1024 nonzero values, all correct.
+N=6, D=64: checked 64 terms over 16777216 inputs, 4096 nonzero values, all correct.

@@ -58,3 +58,15 @@ zstdcat compose.zst | nanoda_bin "$AUDIT/compose.json"
 ```
 
 The composed slice's uncompressed SHA-256 is `9bf0bbd769b87c3f2f08bed7e952e9082dc8a709f62578a8d18d1537053006b0`. See [status](STATUS.md) for the checker result.
+
+**Local composition result.** [The second run](existence.log) exited 0 and checked 98,373 declarations, including `AuditNumericalExistence`. In this file the checker abbreviates theorem proofs with underscores when printing. It checked their values. The second replay uses four checker threads. This new name is part of the audit and does not occur in the release.
+
+## Where the support integral enters
+
+Two lemmas separately extend `Flat.w385255` from nonempty to all finite types. The global height uses `v174784.w190916.w385255` from M03774. The local estimate uses `v174784.w495053.w646672` from M11587. Each includes the shared nonempty result, and the binary model reaches both extensions. Earlier separation, homogeneity and both Liouville implications have no dependency even on the named integral definition `Flat.w844658`. This tests names in the proof terms. It cannot exclude a mathematical rederivation of an equivalent fact under another name.
+
+The [four-column table](support.tsv) can be checked without downloading the full export. Each row includes the declaration itself. A 1 means that the column declaration is reachable.
+
+```bash
+python3 support.py proof-graph.jsonl.gz | diff -u support.tsv -
+```

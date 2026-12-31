@@ -46,7 +46,7 @@ def check_frobenius():
     def twist(t):
         return tuple(mul(x,x) for x in t)
     for s in lines:
-        equal=all(image_rank(t,s)==image_rank(twist(t),s) for t in product(range(4),repeat=2))
+        equal=all([image_rank(t,s)==image_rank(twist(t),s) for t in product(range(4),repeat=2)])
         assert equal==(s==twist(s))
     s,t=(1,2),(2,1)
     assert (image_rank(t,s),image_rank(twist(t),s))==(0,1)

@@ -2,14 +2,14 @@
 
 **Working audit, 31 December 2026.** [Build status](STATUS.md) · [Exact Lean source](Source.md) · [Proof graph](Export.md) · [Tensor argument](Flat.md) · [Heights](Heights.md) · [Frobenius](Frobenius.md) · [Finite comparisons](COMPARISON.md)
 
-The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports. [Nanoda](nanoda.log) checked 98,372 declarations in the exported proof dependencies locally. The independent source rebuild is partial.
+The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports. **Local replay passed.** Nanoda checked [98,372 declarations](nanoda.log) and then [98,373 including the isolated existence proof](existence.log). Only `propext`, `Classical.choice` and `Quot.sound` were permitted. The independent source rebuild is partial.
 
 ## Findings
 
 * `w746401` is a positive approximation predicate. `w026558` rules it out for every $J\le 2^{\delta N}$ along an unbounded sequence of $N$, for some $\delta>0$ and natural $C$. The target is opposite-pair equality scaled by $2^{-CN}$. The sole tolerance is $2^{-2CN}$. Terms are four-cycle contractions with independent splits and dyadic coefficients, modulo an integer table.
-* The source has **two** implications ending in `w549186`. The homogeneous minorant is `Flat.v951689`. The comparison argument passes through strict four-point separation. The support integral is used later, in the local estimates.
+* The source has **two** implications ending in `w549186`. The homogeneous minorant is `Flat.v951689`. The comparison argument passes through strict four-point separation. The [support integral](support.tsv) first enters the height arguments. The global and local branches use different extensions of the same nonempty lemma.
 * `w148654` gives the binary model. `w811547` constructs the arithmetic object. The last step **replaces the reductions**. Its output is equality of image dimensions after entrywise Frobenius for every matrix over the algebraic closure. Calling this numerical structure a shtuka follows ULAM's terminology.
-* The independent arguments here cover the common-split lower bound, the terminal rank obstruction, selected height identities and finite controls. The full mixed-split proof and the constructions of the local models rely on the formal development. This audit makes no claim about ABC, GRH or Artin holomorphy.
+* An exact signed construction with $2^N$ terms forces $0<\delta<1$ even at odd sizes. The independent arguments here also cover the common-split lower bound, the terminal rank obstruction, selected height identities and finite controls. The full mixed-split proof and the constructions of the local models rely on the formal development. This audit makes no claim about ABC, GRH or Artin holomorphy.
 
 ## Dependency graph
 
@@ -25,7 +25,10 @@ flowchart TD
   F --> G["Minimal flat and Liouville inequality · w303269.w549186"]
   G --> H["Global height · w786512"]
   G --> I["Local prime estimates"]
-  J["Support integral · w646672"] --> I
+  Q["Nonempty support · Flat.w385255"] --> R["All finite types · M03774"]
+  R --> H
+  Q --> J["All finite types · M11587"]
+  J --> I
   H --> K["Local heights · w994856"]
   I --> K
   K --> L["Binary model · w666273 and v452872"]

@@ -13,14 +13,31 @@ $$
 
 The predicate `w746401 N J θ acc` asks for $J$ such terms and one integer-valued function $Z$ with $|\theta I(x)-\sum_j B_j(x)-Z(x)|\le\mathrm{acc}$ at every input. The proposition `w026558` asserts that some real $\delta>0$ and natural $C$ work for arbitrarily large $N$ so that **every** natural $J\le 2^{\delta N}$ fails this test at $\theta=2^{-CN}$ and $\mathrm{acc}=2^{-2CN}$. The first number scales the signal. ULAM p. 23 calls both numbers accuracies. There is no explicit exponent or eventual lower bound in this statement.
 
-**Independent upper bound.** Set $p=\lfloor N/2\rfloor$, $b_0=2^p$, $R=2^{N-2p}$. Encode $x_0,x_2$ as triples in $[R]\times[b_0]^2$. Index the terms by $(r,j)\in[R]\times[D]$ and take $h=CN$. Use the four indicator tables
+### An exact construction with $J=2^N$ and a strict constraint on the exponent
+
+**Independent argument.** Suppress the common factor $2^{-CN}$ by setting $h=CN$ in every term and take $Z=0$. First suppose $N=2k$. Let $m=2^k$, put $p=k$, and identify the input alphabet with $[m]^2$. For each $j\in[m]^2$ choose the tables
 
 $$
-[x_0=(r,a,c)],\quad [x_1=j,\ a=d],\quad
-[x_2=(r,d,b)],\quad [x_3=j,\ c=b].
+[x_0=(a,c)],\quad [x_1=j][a=d],\quad [x_2=(d,b)],\quad [x_3=j][b=c].
 $$
 
-Interpret a triple with an out-of-range coordinate as false. Each hit has exactly one contributing term and one bond assignment. This realizes $2^{-CN}I$ exactly with $J=RD\le 2D$ and $Z=0$. Thus $\delta\le1$. Also $C=0$ is impossible since one could take $J=0$ and $Z=I$. A single legal term at $p=h=0$ can already give $[x_0=x_3][x_1=x_2]$ by copying the two bond indices. Its $01\mid23$ matrix is a permutation of rank $D^2$. This rules out reading a summand as rank one across that cut.
+Every input satisfying opposite-pair equality has exactly one contributing $j,a,b,c,d$. Other inputs give zero.
+
+For $N=2k+1$, write each $x_i$ as its $2k$-bit part and one bit $z_i$. Apply the preceding construction to the first part. For the last bit put $\varepsilon(u,v)=v-u$ and write $\delta_{ij}=[z_i=z_j]$. The two-by-two determinant gives
+
+$$
+\delta_{02}\delta_{13}=\delta_{01}\delta_{23}
+  +\varepsilon(z_0,z_3)\varepsilon(z_2,z_1).
+$$
+
+Each old term therefore gives two legal terms on the larger alphabet.
+
+* For the first, double the $a,b$ bonds ($p=k+1$). At each end of these bonds multiply by the indicator that the new bond bit equals the local input bit.
+* For the second, double the $c,d$ bonds ($p=k$). At vertices $0,2$ copy the input bit onto the respective bond via an indicator. At vertices $3,1$ multiply by the input bit minus that bond bit. Summing the extra bits produces precisely the two signed factors above.
+
+All table entries remain signs or zero. The total number of terms is $2\cdot 2^{2k}=D$ for odd $N$, and $D$ for even $N$. Thus **every** witness of the formal lower bound has $0<\delta<1$ because $\delta\ge1$ includes this legal $J$ at every size. Also $C\ge1$ because $C=0$ allows $J=0$ and $Z=I$. The [table verifier](tables.py) constructs all four tables, contracts their nonzero entries with exact signs and compares the full support and values at $0\le N\le6$. See [output](tables.txt). The argument for all $N$ is on paper.
+
+A single legal term at $p=h=0$ can already give $[x_0=x_3][x_1=x_2]$ by copying the two bond indices. Its $01\mid23$ matrix is a permutation of rank $D^2$. This rules out reading a summand as rank one across that cut.
 
 ## Where the contradiction occurs
 
@@ -34,6 +51,32 @@ theorem w423685 : w026558 :=
 * M37296 lines 26–67 use failure of the bound to exclude a comparison flat with thresholds bounded above by a constant times $C^3$ (`w630478`, M84683 line 72). The implication `w219943.w284285` then rules out the corresponding strict four-point separation. This direction needs no prior flat existence.
 * M84683 line 94 and M12252 line 98 convert that failure into two simultaneous approximation statements. M95262 lines 13–39 define them. The first (`w499401`) concerns four-cycle approximations with bounded dyadic exponents, residuals and integer carries. The second (`w159696`) concerns routing every permutation of a binary vector space through edges from a spanning family, with quantitative bounds.
 * M22157 lines 19–48 (`v211985`) combine those statements. The final call `w400053` uses `v205952` (M89301 line 65) and `v523691` (M31428 line 19). M04558 lines 148–151 combine two low-rank errors via `w341364` and finish with `w415100` (M76981 lines 103–149). The large intervening constructions are imported proof obligations for this review.
+
+### The two statements used against failure
+
+The distinction between these two uses of comparison prevents an apparent circle. In M37296, failure of the desired estimate first excludes a flat for a **restricted** threshold class. M16933 is a general implication for any threshold class. Its contrapositive excludes strict separation for the restricted class. M84683 and M12252 then give the two statements below. Only **after** the contradiction is proved does the proof obtain separation and a flat for unrestricted thresholds.
+
+Here is a transcription of M95262 lines 13–39. For a target $f$ and a specified network family, write $R(f;J,l,u,a,z)$ for an exact representation
+
+$$
+f(x)=\sum_{j<J}2^{h_j}t_j(x)+2^{-l}E(x)+2^u Z(x),\qquad
+-l\le h_j<u,\quad |2^{-l}E(x)|\le2^{-a},\quad |Z(x)|\le2^z .
+$$
+
+Exponents and the functions $E,Z$ are integral. Each network $t_j$ sums a product of local sign tables over all edge assignments. A table depends only on the local input and incident bonds. A bond of length $b$ has alphabet size $2^b$. The following rates $C,C'$ are arbitrary positive integers.
+
+* **Four-cycle approximation** ($\mathtt{w499401}$). For every positive integer $\rho$ there are $n_0,\beta$ such that whenever $n\ge n_0(C+C')^3$,
+  $$
+  R(I;2^{\lfloor n/\rho\rfloor},(C+\beta)n,C'n,Cn,\beta n)
+  $$
+  holds on the four-cycle with lengths $(p,p,n-p,n-p)$, with $p$ chosen per term. M84683 line 99 takes $\beta=5$.
+* **Permutation approximation** ($\mathtt{w159696}$). There is a $K$ such that for all natural $\nu,k_0$ one may choose $k\ge k_0$, a spanning list $g_1,\dots,g_D$ in $V=\mathbb F_2^k$ with $D>0$, and natural $\beta,d$ satisfying $D^\nu\le2^k$, $D\le\beta$, $dD\le K\beta$. There exist $n_0,b$ such that whenever $n\ge n_0(C+C')^3$, every permutation $\pi$ of $V$ admits
+  $$
+  R(f_\pi;(C+C'+b)n,(C+b)n,C'n,Cn,bn).
+  $$
+  The network has one edge $(v,i)$ from $v$ to $v+g_i$ with length $dn$. Each vertex has two input letters in $[2^{\beta n}]$. The target requires the second letter at $v$ to equal the first at $\pi(v)$ for every $v$. M12252 lines 98–113 take $K=d=5$, $s=2\nu+k_0+1$, $k=s^2$, $D=\beta=4^s$. The size constraint holds since $2s\nu\le s^2$, and the finite supremum over permutations makes $n_0$ uniform.
+
+The quantifier order differs. In the second branch the number of summands grows only linearly in $n$ for fixed rates, but the network itself can be large. Neither branch supplies a free hypothesis in the final theorem.
 
 **Independent terminal check.** For an $m\times m$ rational matrix $A$, $m=2^n$, suppose $|A_{ij}|\le2^H$ and every entry of $A-I_m/2$ is within $1/(16m)$ of an integer. The $2^m$ column subset sums lie in the sup-norm ball of radius $m2^H$ in the real column space. Any two sums differ in a coordinate where their subset indicators differ. That coordinate is within $1/16$ of a half-integer, so their distance is at least $7/16$. Comparing volumes of disjoint open balls of radius $7/32$ in that space, whose dimension equals the rational rank $d$, gives
 
@@ -89,3 +132,5 @@ Absolute bounds hold entrywise. The conclusion is $v-\kappa N\le\max(s,0)$. The 
 * The certificate is used concretely in M31534 lines 73–78. Minimality supplies finite tests via `w039973.w883009` (M51174 lines 136–156), then the proof calls `C.liouville`.
 
 **Support integral.** The identity `w646672` (M11587 lines 87–90, ULAM Theorem 8.4) is absent from the transitive module imports of M91195, M84683, M16933, M59042 and M19771. M19771 separately imports M03577, which proves the nonempty version at line 165. The wrapper above never invokes that identity. The later M38209 line 86 explicitly rewrites with `w646672` twice. The source therefore supports a later role for the integral in the prime estimates. The comparison argument itself is traceable through separation and the four-point geometry.
+
+**A finer dependency check.** Testing all four names in exported proof terms shows that even the integral definition is absent from the comparison and Liouville proofs. Both branches reach the nonempty case `Flat.w385255`. The global height uses the all-finite version `w190916.w385255` in M03774. The local estimates use the parallel extension `w495053.w646672` in M11587. See [the four-column table](support.tsv).

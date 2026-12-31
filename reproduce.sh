@@ -6,6 +6,8 @@ here="$(cd "$(dirname "$0")" && pwd)"
 data="$here"
 if test -e "$here/../evidence/tarballs.sha256"; then data="$here/../evidence"; fi
 python3 "$here/compare.py" | diff -u "$here/compare.txt" -
+python3 "$here/tables.py" | diff -u "$here/tables.txt" -
+python3 "$here/support.py" "$data/proof-graph.jsonl.gz" | diff -u "$data/support.tsv" -
 rev=d4095ece07abc1a29b3b774a14932f72dc158b13
 base="https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/$rev/original"
 test ! -e Arithmetic || { echo "Please use an empty directory" >&2; exit 1; }
@@ -26,6 +28,8 @@ grep -F 'version 4.34.1' version.txt
 lake exe cache get
 lake build +P.M32970
 lake env lean "$here/Lower.lean" | tee lower.log
+lake build +P.M91195
+lake env lean "$here/Bound.lean" | tee bound.log
 lake build +P.M14770 +P.M27266 +P.M30167 2>&1 | tee existence-build.log
 lake env lean "$here/Audit.lean" | tee existence.log
 # Fail if any printed axiom list contains unexpected declarations.
