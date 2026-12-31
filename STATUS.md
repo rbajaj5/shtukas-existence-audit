@@ -1,17 +1,17 @@
 # Local verification status
 
-2026-12-31 18:52 UTC
+2026-12-31 18:57 UTC
 
-**417 of 1707 project modules** have local compiled outputs in the existence import graph. Counts exclude Mathlib. Rows overlap because modules share imports.
+**493 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
 | P.M32970 · Predicate | 1 / 1 | present |
-| P.M91195 · Lower bound | 258 / 342 | pending |
-| P.M16933 · Four-point to flat | 75 / 83 | pending |
-| P.M19771 · Liouville implication | 91 / 131 | pending |
-| P.M27339 · Binary construction | 210 / 639 | pending |
-| P.M14770 · Binary existence | 417 / 1593 | pending |
+| P.M91195 · Lower bound | 334 / 342 | pending |
+| P.M16933 · Four-point to flat | 83 / 83 | present |
+| P.M19771 · Liouville implication | 99 / 131 | pending |
+| P.M27339 · Binary construction | 221 / 639 | pending |
+| P.M14770 · Binary existence | 493 / 1593 | pending |
 | P.M27266 · Arithmetic construction | 118 / 424 | pending |
 | P.M30167 · Frobenius replacement | 160 / 1055 | pending |
 
