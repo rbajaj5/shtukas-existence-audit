@@ -1,0 +1,6 @@
+'_private._stdin.0.ExistenceAudit.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w026558.w549186' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w303269.w549186' depends on axioms: [propext, Classical.choice, Quot.sound]

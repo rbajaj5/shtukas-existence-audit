@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 19:16 UTC
+2026-12-31 19:21 UTC
 
-**838 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
+**992 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
@@ -10,16 +10,18 @@
 | P.M91195 · Lower bound | 342 / 342 | present |
 | P.M16933 · Four-point to flat | 83 / 83 | present |
 | P.M19771 · Liouville implication | 131 / 131 | present |
-| P.M27339 · Binary construction | 459 / 639 | pending |
-| P.M14770 · Binary existence | 822 / 1593 | pending |
-| P.M27266 · Arithmetic construction | 241 / 424 | pending |
-| P.M30167 · Frobenius replacement | 358 / 1055 | pending |
+| P.M27339 · Binary construction | 524 / 639 | pending |
+| P.M14770 · Binary existence | 976 / 1593 | pending |
+| P.M27266 · Arithmetic construction | 295 / 424 | pending |
+| P.M30167 · Frobenius replacement | 457 / 1055 | pending |
 
 ## Lean 4.34.1 source build
 
 Lean compiled the original P.M32970. All four [predicate checks](Lower.lean) passed, including the zero-exponent test. See [local output](lower.log). The archive checks, module inventory and finite Python controls passed.
 
 The original P.M91195 build and [lower-bound check](Bound.lean) passed. See the [Lean output](bound.log).
+
+Lean also accepted the [refined Liouville statement](FlatCheck.lean) preserving the comparison property of the selected flat. See the [axiom log](flat-check.log).
 
 The source rebuild is incomplete. The separate Audit.lean run is pending.
 

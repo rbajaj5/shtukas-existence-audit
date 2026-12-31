@@ -134,3 +134,13 @@ Absolute bounds hold entrywise. The conclusion is $v-\kappa N\le\max(s,0)$. The 
 **Support integral.** The identity `w646672` (M11587 lines 87–90, ULAM Theorem 8.4) is absent from the transitive module imports of M91195, M84683, M16933, M59042 and M19771. M19771 separately imports M03577, which proves the nonempty version at line 165. The wrapper above never invokes that identity. The later M38209 line 86 explicitly rewrites with `w646672` twice. The source therefore supports a later role for the integral in the prime estimates. The comparison argument itself is traceable through separation and the four-point geometry.
 
 **A finer dependency check.** Testing all four names in exported proof terms shows that even the integral definition is absent from the comparison and Liouville proofs. Both branches reach the nonempty case `Flat.w385255`. The global height uses the all-finite version `w190916.w385255` in M03774. The local estimates use the parallel extension `w495053.w646672` in M11587. See [the four-column table](support.tsv).
+
+### A checked refinement of the Liouville conclusion
+
+There is a distinction between the structure type and the witness chosen in M59042. A value of `w039973` has closedness, homogeneity, minimality and a Liouville inequality. The field list by itself does not assert that every flat in the family compares tensors. To make the construction explicit, [FlatCheck.lean](FlatCheck.lean) adapts the last step of M59042 and checks
+
+```lean
+∃ C : w039973, C.K = w474805 ∧ C.F.v974137 w724855.v233276
+```
+
+Here `w474805` is exactly the set of homogeneous comparison flats for unrestricted thresholds. The argument keeps the family's identity through the choice of the minimal flat. It uses the release's quantitative estimate and congruence conversion. No new assumption is introduced. [Lean 4.34.1 output](flat-check.log) records the three standard axioms for separation, the resulting plane, the expanded pointwise minorant, this refinement and both original implications. This additional theorem belongs to the audit.
