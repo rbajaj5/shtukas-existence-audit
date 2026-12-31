@@ -74,7 +74,7 @@ At $p=5,r=1$ the unit root of $X^2-2X+5$ is $12\bmod125$, and $R_1=-1/2\equiv62$
 In [LAGS.md](https://github.com/rbajaj5/a183068-supercongruence/blob/a59fc418cbdad72211d2d15a5655397be96afbe0/experiments/gaussian-prime-gram-zooms/LAGS.md#L9-L42), let $L$ be the second tensor action on the eigenvalue-1 space of $M_s\otimes M_t$ and $Q=\det(I-TL)$. Taking the Cesàro average of each unit phase projects onto that space. In the determinant sign convention, for $d>0$,
 
 $$
-[T^d](-TQ'/Q)=\operatorname{tr}(L^d)=4C_d,\qquad \deg Q=4C_0.
+[T^d]\bigl(-TQ'/Q\bigr)=\operatorname{tr}(L^d)=4C_d,\qquad \deg Q=4C_0.
 $$
 
 With one split hit of norm 5 in each row and no other counts, $(2+i)^4/25=(-7+24i)/25$ gives $C_1=-7/50$. A root order cannot give this signed lag. Moreover [ENE.md](https://github.com/rbajaj5/a183068-supercongruence/blob/a59fc418cbdad72211d2d15a5655397be96afbe0/experiments/gaussian-prime-gram-zooms/ENE.md#L47-L61) distinguishes an index shift $g_j(F_dA)=g_{dj}(A)$ from pointwise multiplication of ghosts. With $A=(1-T)^2$ the first ghost of $F_2A$ is 2, that of $A\star A$ is 4. Even ghost injectivity needs care after reduction, since $1-T^p$ and $1$ have identical logarithmic derivatives over $\mathbb F_p$. None of these formal-series operations implies the all-matrix descent condition.
