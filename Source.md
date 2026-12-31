@@ -89,4 +89,6 @@ LEAN_NUM_THREADS=1 lake --packages=local.json build +P.M14770 +P.M27266 +P.M3016
 LEAN_NUM_THREADS=1 lake --packages=local.json env lean "$AUDIT/Audit.lean"
 ```
 
+The [modular build log](modules-build.log) ends with 10,377 Lake jobs and covers the pass that brought the cumulative local total to 1,681 project modules.
+
 The local disk budget required removing completed `.setup.json` inputs under the project's `.lake/build/ir` tree after their corresponding Lake traces had been written. They are regenerated as needed. The public [inventory](compiled.tsv) reports hashes of the compiled modules separately from the [source hashes](modules.tsv).
