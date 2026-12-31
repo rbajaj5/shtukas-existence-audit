@@ -83,3 +83,27 @@ python3 trace.py w357961.w026558.w549186 w646672
 ```
 
 For a dependency of the composed theorem, query each of its three roots. The extra theorem and the downstream consumer are outside this original three-root graph.
+
+## Which dependencies are in the proof bodies?
+
+The [named checks](bridges.tsv) cover 79 positive and 24 negative claims about the graph. For 76 pairs a path follows only references in declaration values. For example, both consequences of failure use the implication from strict four-point separation to a comparison flat. Neither relies on a previously proved instance of the unrestricted lower bound. The remaining three positive pairs need at least one type edge. They link the two consequences to their stated targets and the replacement theorem to its implication type. An absent path concerns the named declaration in this export. It does not rule out an equivalent lemma under another name.
+
+This resolves a possible source of confusion in reading the arrows. The proof of the implication from the lower bound to the Liouville structure does not itself require a proof of the premise. The proof of binary existence supplies that premise. Likewise the construction of an arithmetic object from a binary model and the replacement of reductions are separate implications. The isolated subterm applies all three results.
+
+The [checker](bridges.py) also verifies that every one of the 95,439 blocks is reachable from the three named roots, with all 3,163,518 edges resolved. The rows below are disjoint. Membership includes the roots themselves, type dependencies, definitions and library results.
+
+| Reached from exactly these roots | Blocks |
+|---|---:|
+| Binary existence only | 22,819 |
+| Arithmetic construction only | 6,693 |
+| Replacement only | 302 |
+| Binary and arithmetic | 8,542 |
+| Binary and replacement | 318 |
+| Arithmetic and replacement | 5,002 |
+| All three | 51,763 |
+
+Run the following on the delivered graph. The checker writes the counts to standard error and the pairwise results to standard output.
+
+```bash
+python3 bridges.py proof-graph.jsonl.gz | diff -u bridges.tsv -
+```

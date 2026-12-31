@@ -9,6 +9,7 @@ python3 "$here/compare.py" | diff -u "$here/compare.txt" -
 python3 "$here/carry.py" | diff -u "$here/carry.txt" -
 python3 "$here/tables.py" | diff -u "$here/tables.txt" -
 python3 "$here/support.py" "$data/proof-graph.jsonl.gz" | diff -u "$data/support.tsv" -
+python3 "$here/bridges.py" "$data/proof-graph.jsonl.gz" | diff -u "$data/bridges.tsv" -
 rev=d4095ece07abc1a29b3b774a14932f72dc158b13
 base="https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/$rev/original"
 test ! -e Arithmetic || { echo "Please use an empty directory" >&2; exit 1; }

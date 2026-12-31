@@ -1,6 +1,6 @@
 # From the Liouville certificate to arithmetic existence
 
-This is a static reading of project 13 of the 12 December release. Locations are in `Arithmetic/project-13/src/P/Mxxxxx.lean`. The default namespace is `w357961`. The paper references are [§§5, 7, 8 and 18](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf). The argument below distinguishes mathematical checks from the source's use of imported lemmas. It supplies no local kernel log.
+This appendix follows project 13 of the 12 December release. Locations are in `Arithmetic/project-13/src/P/Mxxxxx.lean`. The default namespace is `w357961`. The paper references are [§§5, 7, 8 and 18](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf). The argument below distinguishes mathematical checks from the source's use of imported lemmas. The final two sections link to the local Lean checks.
 
 ## What the certificate contributes
 
