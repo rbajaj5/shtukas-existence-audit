@@ -4,6 +4,8 @@
 
 ## Original declarations
 
+The audited [PDF](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf) has SHA-256 `9288b5471eaed7db31e592e826bb8657de0a37c0e0dedf5f15ee6d3413ad3ba1`. On p. 23 the identifier is `v951689`. The project-13 search returned no `w951689`.
+
 The following excerpts are from the December 12 source. The first block is in namespace `w357961`, at `src/P/M32970.lean` lines 11–30. The second is in namespace `w357961.v810778`, at `src/P/M91195.lean` lines 10–11. The paper omits the formula for the approximation predicate. Its negation occurs **inside** the quantified lower bound.
 
 ```lean
@@ -47,7 +49,7 @@ cd "$work"
 bash "$AUDIT/reproduce.sh"
 ```
 
-The [script](reproduce.sh) runs the finite controls, downloads and checks all 14 [hashes](tarballs.sha256), extracts the archives, compares the source and import tables, prints both blocks and builds the three existence imports with Lean 4.34.1. It runs [Lower.lean](Lower.lean) first and [Audit.lean](Audit.lean) after the full build. The latter adds a stand-alone theorem for the subterm supplied to the consumer in M30189. It also tests definitional preservation of the underlying model, local places and specialization under replacement. Its test and the [proof export replay](Export.md) are separate procedures. Check the [status](STATUS.md) before attributing a completed run to this audit.
+The [script](reproduce.sh) runs the finite controls, downloads and checks all 14 [hashes](tarballs.sha256), extracts the archives, compares the source and import tables, prints both blocks and builds the three existence imports with Lean 4.34.1. It checks [the one-bit identity](LastBit.lean), then [Lower.lean](Lower.lean) and [Bound.lean](Bound.lean) at the corresponding build milestones and [Audit.lean](Audit.lean) after the three-root build. The latter adds a stand-alone theorem for the subterm supplied to the consumer in M30189. It also tests definitional preservation of the underlying model, local places and specialization under replacement. Its test and the [proof export replay](Export.md) are separate procedures. Check the [status](STATUS.md) before attributing a completed run to this audit.
 
 **Local build settings.** The supplied manifest pins Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. Here git fetch failed, so the nine package trees were unpacked from GitHub codeload tarballs at each manifest revision. An extra Lake JSON file selected those directories, with the original source, manifest and toolchain entries unchanged. For that layout, after placing each package under `.lake/packages/NAME`, run these commands in the project directory.
 

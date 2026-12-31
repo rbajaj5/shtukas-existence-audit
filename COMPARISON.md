@@ -16,6 +16,41 @@ $$
 
 The last step uses the specified unramified direct sum and its local determinant. This expression uses four squared norms. The script checks all 1,536 accepted triples for $p=n=2$, where the answer is $\ln(8/3)$. In [Gram LOCAL.md](https://github.com/rbajaj5/a183068-supercongruence/blob/a59fc418cbdad72211d2d15a5655397be96afbe0/experiments/gaussian-prime-gram-zooms/LOCAL.md#L68-L83), a related identity $(\ln 2)I_{\rm bits}=\lambda K'(\lambda)-K(\lambda)$ follows by integrating the log density under a deliberately tilted Haar law. That experiment measures dependence created by the tilt.
 
+## An exact one-row identity for the local factor
+
+Here is another way to recover the same number, using the actual objective of (A5). Write $m_j=p^j-1$ and let $B_m(t)$ denote the right-hand objective on a single row $[1\mid m]$ at weights $(t,1-t)$, where $m\ge1$. In M64137 lines 138–148 and M32461 lines 44–51 the constraints force $t=\dim U$. For any such dimension the single nonzero data column fills the ambient line. A nondegenerate Gaussian indicator filtration supplies every $t\in(0,1)$ by varying its step, conditional on the object (Theorem 4.2). The zero subspace gives $t=0$. The scalar computation is independent of existence.
+
+$$
+B_m(t)=h(t)+(1-t)\ln m
+=\ln(m+1)-D_{\rm KL}\big((t,1-t)\,\Vert\,(1,m)/(m+1)\big).
+$$
+
+The positive part in (A5) changes nothing here. Taking the difference of **right sides** at the maximizing dimension and at zero gives
+
+$$
+\sum_{j=1}^n \left[B_{m_j}(p^{-j})-B_{m_j}(0)\right]
+=\sum_{j=1}^n\ln\frac{p^j}{p^j-1}
+=\ln L_p(1,V_n).
+$$
+
+For $p=n=2$ the two ratios are $2$ and $4/3$. This uses the particular representation in the local repository. The identity neither identifies the local indices on the left of (A5) with information nor allows subtraction of two inequalities to infer an index bound. Holding the column sums fixed also prevents replacing the objective by its free Gibbs maximum in general. For $m=1,t=0$ the constrained value is zero and the free maximum is $\ln2$.
+
+### A Witt carry can vanish at exactly those inputs
+
+For odd $p$ the homogeneous finite logarithm of Proposition 17.2 satisfies
+
+$$
+\beta_p(a,b)=\sum_{k=1}^{p-1}\frac{a^k(a+b)^{p-k}}k
+=\frac{(a+b)^p-a^p-b^p}{p}\pmod p.
+$$
+
+The numerator is divided in the integers first. Indeed, expand $b^p=((a+b)-a)^p$ and use $\binom pk/p\equiv(-1)^{k-1}/k$. This gives
+$c_1(a+b)-c_1(a)-c_1(b)=-\beta_p(a,b)$. The cocycle law follows by cancellation on three inputs. The real additive defect uses $(a+b)h(a/(a+b))$ and satisfies the same cocycle law.
+
+For **the same row** $(1,p^j-1)$ every monomial in the finite logarithm vanishes, since $1+(p^j-1)=0\bmod p$. The real entropy defect is positive, and so is the local log ratio above. For example $p=3,j=1$ gives a zero carry and $\ln(3/2)$ as the information increment. The rational optimizing weight $p^{-j}$ has no reduction modulo $p$. Thus a shared cocycle law does not give equality of these quantities.
+
+[Exact controls](carry.py) check the polynomial coefficient congruence, all residue pairs and triples for seven odd primes and the rational factor obtained by exponentiating the difference of objectives against the order formula for $\mathrm{GL}_n$, $n\le6$. See [output](carry.txt).
+
 ## Frobenius and what a local polynomial forgets
 
 [Definition 5.3, p. 14](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=14) tests $\dim t^{(p)} \operatorname{red}_p S=\dim t\operatorname{red}_p S$ for **every** matrix over $\overline{\mathbb F}_p$. Matrices over $\mathbb F_p$ alone give a tautology. In the ordinary perfect-field case, coordinate Frobenius $\phi$ identifies the left side with $\dim t\phi^{-1} S$ for the reduced subspace $S$. Taking $\ker t=S$ forces $\phi^{-1}S=S$ by equal dimensions. Uniqueness of reduced row echelon form then gives a basis over $\mathbb F_p$. The converse follows by applying $\phi$. This proof uses ordinary vector spaces.

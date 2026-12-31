@@ -1,0 +1,7 @@
+p=3: all 27 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=3/2.
+p=5: all 125 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=5/4.
+p=7: all 343 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=7/6.
+p=11: all 1331 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=11/10.
+p=13: all 2197 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=13/12.
+p=17: all 4913 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=17/16.
+p=19: all 6859 cocycle triples and GL orders through n=6 passed. Carry(1,p-1)=0, exp(gap)=19/18.

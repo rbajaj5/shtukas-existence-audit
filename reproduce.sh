@@ -6,6 +6,7 @@ here="$(cd "$(dirname "$0")" && pwd)"
 data="$here"
 if test -e "$here/../evidence/tarballs.sha256"; then data="$here/../evidence"; fi
 python3 "$here/compare.py" | diff -u "$here/compare.txt" -
+python3 "$here/carry.py" | diff -u "$here/carry.txt" -
 python3 "$here/tables.py" | diff -u "$here/tables.txt" -
 python3 "$here/support.py" "$data/proof-graph.jsonl.gz" | diff -u "$data/support.tsv" -
 rev=d4095ece07abc1a29b3b774a14932f72dc158b13
@@ -25,6 +26,7 @@ sed -n '10,11p' src/P/M91195.lean
 cat lean-toolchain
 lean --version | tee version.txt
 grep -F 'version 4.34.1' version.txt
+lean "$here/LastBit.lean" | diff -u "$data/bit.log" -
 lake exe cache get
 lake build +P.M32970
 lake env lean "$here/Lower.lean" | tee lower.log

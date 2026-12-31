@@ -1,23 +1,30 @@
 # Local verification status
 
-2026-12-31 18:47 UTC
+2026-12-31 18:52 UTC
 
-**290 of 1707 project modules** have local compiled outputs in the existence import graph. This count excludes Mathlib. A compiled module may contain unused declarations.
+**417 of 1707 project modules** have local compiled outputs in the existence import graph. Counts exclude Mathlib. Rows overlap because modules share imports.
 
-| Milestone | Local output |
-|---|---|
-| P.M32970 · Predicate | present |
-| P.M91195 · Lower bound | pending |
-| P.M19771 · Liouville implication | pending |
-| P.M27339 · Binary construction | pending |
-| P.M14770 · Binary existence | pending |
-| P.M27266 · Arithmetic construction | pending |
-| P.M30167 · Frobenius replacement | pending |
+| Milestone | Compiled / needed | Target module |
+|---|---:|---|
+| P.M32970 · Predicate | 1 / 1 | present |
+| P.M91195 · Lower bound | 258 / 342 | pending |
+| P.M16933 · Four-point to flat | 75 / 83 | pending |
+| P.M19771 · Liouville implication | 91 / 131 | pending |
+| P.M27339 · Binary construction | 210 / 639 | pending |
+| P.M14770 · Binary existence | 417 / 1593 | pending |
+| P.M27266 · Arithmetic construction | 118 / 424 | pending |
+| P.M30167 · Frobenius replacement | 160 / 1055 | pending |
 
-Lean 4.34.1 compiled the original P.M32970. All four [predicate checks](Lower.lean) passed, including the zero-exponent test. See [local output](lower.log). The source rebuild is incomplete. The separate Audit.lean run is pending. The archive checks, module inventory and finite Python controls passed.
+## Lean 4.34.1 source build
 
-The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. Nanoda [rechecked all 98,372 declarations](nanoda.log) in this selection locally. It exited 0 with just propext, Classical.choice and Quot.sound. A [second run](existence.log) also exited 0. It verified 98,373 declarations including the isolated existence proof. The proof and its type were both pulled from the original export.
+Lean compiled the original P.M32970. All four [predicate checks](Lower.lean) passed, including the zero-exponent test. See [local output](lower.log). The archive checks, module inventory and finite Python controls passed.
 
-Build log error count is 0. Earlier attempts were interrupted during sustained memory pressure. The count only covers emitted diagnostics.
+The source rebuild is incomplete. The separate Audit.lean run is pending.
+
+Build logs emitted 0 error lines. Early attempts were interrupted during memory pressure and restarted incrementally. The count only covers emitted diagnostics.
+
+## Separate proof replay
+
+The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. Nanoda [rechecked all 98,372 declarations](nanoda.log) in this selection locally. It exited 0 with only propext, Classical.choice and Quot.sound permitted. A [second run](existence.log) also exited 0. It verified 98,373 declarations including the isolated existence proof. The proof and its type were both pulled from the original export.
 
 [Audit and dependency graph](README.md) · [Independent MIT records for the original release](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html)

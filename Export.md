@@ -70,3 +70,16 @@ The [four-column table](support.tsv) can be checked without downloading the full
 ```bash
 python3 support.py proof-graph.jsonl.gz | diff -u support.tsv -
 ```
+
+## Query any block without rebuilding
+
+The [path finder](trace.py) reads the delivered graph with Python's standard library. Run these examples from the audit directory. With one argument it reports the complete closure size and axioms. With two it labels a shortest path as type or value dependencies. Inductive families display their first name. Use a qualified name when a suffix is ambiguous.
+
+```bash
+python3 trace.py w487609
+python3 trace.py w148654 w423685
+python3 trace.py w994856 w646672
+python3 trace.py w357961.w026558.w549186 w646672
+```
+
+For a dependency of the composed theorem, query each of its three roots. The extra theorem and the downstream consumer are outside this original three-root graph.

@@ -10,6 +10,7 @@ The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) re
 * The source has **two** implications ending in `w549186`. The homogeneous minorant is `Flat.v951689`. The comparison argument passes through strict four-point separation. The [support integral](support.tsv) first enters the height arguments. The global and local branches use different extensions of the same nonempty lemma.
 * `w148654` gives the binary model. `w811547` constructs the arithmetic object. The last step **replaces the reductions**. Its output is equality of image dimensions after entrywise Frobenius for every matrix over the algebraic closure. Calling this numerical structure a shtuka follows ULAM's terminology.
 * An exact signed construction with $2^N$ terms forces $0<\delta<1$ even at odd sizes. The independent arguments here also cover the common-split lower bound, the terminal rank obstruction, selected height identities and finite controls. The full mixed-split proof and the constructions of the local models rely on the formal development. This audit makes no claim about ABC, GRH or Artin holomorphy.
+* In [the comparison](COMPARISON.md), the log factor from Langlands-Local-Information equals a sum of differences of one-row (A5) objectives. The Witt carry vanishes for those rows at odd primes. The Gaussian-prime unit-root congruence translates to a block of Witt digits, tested in 18 cases.
 
 ## Dependency graph
 
