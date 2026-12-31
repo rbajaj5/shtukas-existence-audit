@@ -1,0 +1,51 @@
+# Shtukas over Spec ℤ · existence audit
+
+**Working audit, 31 December 2026.** [Build status](STATUS.md) · [Tensor argument](Flat.md) · [Heights](Heights.md) · [Finite comparisons](COMPARISON.md)
+
+The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports.
+
+## Findings
+
+* `w746401` is a positive approximation predicate. `w026558` rules it out for every $J\le 2^{\delta N}$ along an unbounded sequence of $N$, for some $\delta>0$ and natural $C$. The target is opposite-pair equality scaled by $2^{-CN}$. The sole tolerance is $2^{-2CN}$. Terms are four-cycle contractions with independent splits and dyadic coefficients, modulo an integer table.
+* The source has **two** implications ending in `w549186`. The homogeneous minorant is `Flat.v951689`. The comparison argument passes through strict four-point separation. The support integral is used later, in the local estimates.
+* `w148654` gives the binary model. `w811547` constructs the arithmetic object. The last step **replaces the reductions**. Its output is equality of image dimensions after entrywise Frobenius for every matrix over the algebraic closure. Calling this numerical structure a shtuka follows ULAM's terminology.
+* The independent arguments here cover the common-split lower bound, the terminal rank obstruction, selected height identities and finite controls. The full mixed-split proof and the constructions of the local models rely on the formal development. This audit makes no claim about ABC, GRH or Artin holomorphy.
+
+## Dependency graph
+
+Arrows indicate mathematical prerequisites, with intermediate lemmas grouped. The [import list](imports.tsv) uses the opposite convention, consumer first.
+
+```mermaid
+flowchart TD
+  A["Two consequences of failure"] --> B["Contradiction · v211985"]
+  B --> C["Lower bound · w423685"]
+  C --> D["Separation · w481863"]
+  D --> E["Comparison flat · w284285"]
+  E --> F["Homogeneous minorant · v951689"]
+  F --> G["Minimal flat and Liouville inequality · w303269.w549186"]
+  G --> H["Global height · w786512"]
+  G --> I["Local prime estimates"]
+  J["Support integral · w646672"] --> I
+  H --> K["Local heights · w994856"]
+  I --> K
+  K --> L["Binary model · w666273 and v452872"]
+  L --> M["Arithmetic object · w811547"]
+  N["Restriction and base change · w074383"] --> O["New reductions · w905805 and w391135"]
+  M --> O
+  O --> P["Numerical existence · w487609"]
+```
+
+## Reproduce
+
+From this directory run `python3 compare.py | diff -u compare.txt -`. From a clean extraction of `Arithmetic/project-13`, using Lean 4.34.1 and its supplied manifest, run the following with `AUDIT` pointing to this directory.
+
+```bash
+python3 "$AUDIT/inventory.py" reproduced
+diff -u "$AUDIT/modules.tsv" reproduced/modules.tsv
+lake exe cache get
+lake build +P.M14770 +P.M27266 +P.M30167
+lake env lean "$AUDIT/Lower.lean"
+lake env lean "$AUDIT/Audit.lean"
+```
+
+The Lean checks are under development until the build status records a successful run.

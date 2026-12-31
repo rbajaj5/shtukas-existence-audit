@@ -1,0 +1,15 @@
+Local modules in the three-root union: 1707
+Lines (splitlines): 216817
+Import edges including direct external imports: 3706
+P.M32970 1 modules including root. M11587 present: False
+P.M91195 342 modules including root. M11587 present: False
+P.M84683 40 modules including root. M11587 present: False
+P.M16933 83 modules including root. M11587 present: False
+P.M59042 116 modules including root. M11587 present: False
+P.M19771 131 modules including root. M11587 present: False
+P.M27339 639 modules including root. M11587 present: True
+P.M14770 1593 modules including root. M11587 present: True
+P.M27266 424 modules including root. M11587 present: False
+P.M30167 1055 modules including root. M11587 present: False
+Lexical hits for audit pattern: 0
+Files mentioning w951689: 0

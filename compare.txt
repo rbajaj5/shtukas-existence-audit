@@ -1,0 +1,5 @@
+GL_2(F_2): 1536 accepted triples. All pairs uniform, exp(I_cond in nats) = 8/3.
+Conjugate permutations, different mixed traces (0,5). F4: all 5 lines, 16 row tests each, witness (0,1).
+Witt: depth-three bijections, uniform prefixes and depth-two carry/product checks at 2,3,5,7.
+CM digit identity: 18 cases. At p=5, r=1: alpha=12, R=62, R/alpha=26 mod 125, digits (1,0,1).
+Single norm-5 split hit: C1=-7/50, g1=-14/25. Shift versus eñe square first ghosts: 2,4.
