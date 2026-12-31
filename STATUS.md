@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 22:21 UTC
+2026-12-31 22:26 UTC
 
-**1706 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
+**1707 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
@@ -13,9 +13,7 @@
 | P.M27339 · Binary construction | 639 / 639 | present |
 | P.M14770 · Binary existence | 1593 / 1593 | present |
 | P.M27266 · Arithmetic construction | 424 / 424 | present |
-| P.M30167 · Frobenius replacement | 1054 / 1055 | pending |
-
-Pending project files include `P.M30167`.
+| P.M30167 · Frobenius replacement | 1055 / 1055 | present |
 
 ## Lean 4.34.1 source build
 
@@ -29,7 +27,7 @@ The [simultaneous height check](HeightsCheck.lean) passed, including the constru
 
 [Arithmetic existence](ArithmeticCheck.lean) passed without the replacement step. See [the original construction and axiom output](arithmetic.log).
 
-The source rebuild is incomplete. The separate Audit.lean run is pending.
+The three existence roots built. The additional Audit.lean run is pending.
 
 Build logs emitted 0 error lines. Early attempts were interrupted during memory pressure and restarted incrementally. The count only covers emitted diagnostics.
 
@@ -38,5 +36,3 @@ Build logs emitted 0 error lines. Early attempts were interrupted during memory 
 The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. Nanoda [rechecked all 98,372 declarations](nanoda.log) in this selection locally. It exited 0 with only propext, Classical.choice and Quot.sound permitted. A [second run](existence.log) also exited 0. It verified 98,373 declarations including the isolated existence proof. The proof and its type were both pulled from the original export.
 
 [Audit and dependency graph](README.md) · [Independent MIT records for the original release](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html)
-
-Lake has prepared inputs for P.M30167. They count as completed only after the compiled output and trace are both present.

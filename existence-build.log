@@ -1,0 +1,1263 @@
+⚠ [8924/9992] Replayed Q.M38425
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8934/9992] Replayed Q.M17382
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [8936/9992] Replayed Q.M87013
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8937/9992] Replayed Q.M96161
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8938/9992] Replayed Q.M65999
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8943/9992] Replayed Q.M49307
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8945/9992] Replayed Q.M09019
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8946/9992] Replayed Q.M04940
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+⚠ [8950/10173] Replayed Q.M76212
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8952/10173] Replayed Q.M96863
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8953/10173] Replayed Q.M84779
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8955/10173] Replayed Q.M63675
+warning: src/Q/M63675.lean:12:0: automatically included section variable(s) unused in theorem `w983227.v027222`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8960/10630] Built P.M07174 (19s)
+✔ [8961/10630] Built P.M58324 (22s)
+✔ [8962/10630] Built P.M23878 (23s)
+✔ [8963/10630] Built P.M16081 (23s)
+✔ [8964/10630] Built P.M12669 (9.0s)
+✔ [8965/10630] Built P.M96956 (11s)
+✔ [8966/10630] Built P.M67583 (16s)
+✔ [8967/10630] Built P.M24550 (13s)
+✔ [8968/10630] Built P.M65373 (8.6s)
+✔ [8969/10630] Built P.M63681 (6.9s)
+✔ [8975/10630] Built P.M09279 (9.9s)
+✔ [9012/10630] Built P.M14080 (9.5s)
+✔ [9013/10630] Built P.M61581 (7.5s)
+✔ [9018/10630] Built P.M77786 (8.1s)
+✔ [9023/10630] Built P.M94940 (7.1s)
+✔ [9033/10630] Built P.M48689 (12s)
+✔ [9042/10630] Built P.M92125 (14s)
+✔ [9044/10630] Built P.M86421 (12s)
+✔ [9048/10630] Built P.M02369 (21s)
+✔ [9049/10630] Built P.M69925 (25s)
+⚠ [9055/10630] Replayed Q.M18194
+warning: src/Q/M18194.lean:28:23: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
+warning: src/Q/M18194.lean:60:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:62:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:128:15: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: src/Q/M18194.lean:175:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/Q/M18194.lean:191:42: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:194:28: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:252:62: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:64: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:70: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:260:57: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum, Nat.cast_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:302:72: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:306:43: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9056/10630] Built P.M71497 (26s)
+⚠ [9060/10630] Built Q.M49862 (29s)
+warning: src/Q/M49862.lean:17:48: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49862.lean:58:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M49862.lean:59:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M49862.lean:34:84: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9063/10630] Built P.M35160 (25s)
+⚠ [9065/10630] Built Q.M15210 (25s)
+warning: src/Q/M15210.lean:103:22: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M15210.lean:150:24: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M15210.lean:212:32: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9072/10630] Replayed Q.M31110
+warning: src/Q/M31110.lean:165:14: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M31110.lean:273:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M31110.lean:282:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9073/10630] Built P.M28907 (30s)
+✔ [9082/10630] Built P.M65961 (30s)
+⚠ [9090/10630] Replayed P.M77116
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [9097/10630] Replayed P.M19394
+warning: src/P/M19394.lean:70:0: automatically included section variable(s) unused in theorem `w357961.v747052.w442151`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M19394.lean:101:36: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9099/10630] Replayed P.M60539
+warning: src/P/M60539.lean:51:13: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/P/M60539.lean:52:49: This simp argument is unused:
+  v695908
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.inf_insert, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M60539.lean:128:21: This simp argument is unused:
+  w237600
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9103/10630] Replayed Q.M97701
+warning: src/Q/M97701.lean:14:0: automatically included section variable(s) unused in theorem `w548559.w695311`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M97701.lean:47:0: automatically included section variable(s) unused in theorem `w548559.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9104/10630] Replayed Q.M54411
+warning: src/Q/M54411.lean:22:59: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:26:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:28:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:41:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:42:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:45:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:46:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:47:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:52:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:115:0: automatically included section variable(s) unused in theorem `w548559.w265716.toR`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M54411.lean:120:0: automatically included section variable(s) unused in theorem `w548559.w790130.toI`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9116/10630] Built Q.M38002 (38s)
+warning: src/Q/M38002.lean:168:71: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M38002.lean:169:42: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M38002.lean:170:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9118/10630] Built P.M76324 (38s)
+⚠ [9119/10630] Replayed P.M03765
+warning: src/P/M03765.lean:53:13: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead
+warning: src/P/M03765.lean:69:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9125/10630] Replayed P.M25273
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [9130/10630] Built Q.M56457 (41s)
+warning: src/Q/M56457.lean:92:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:92:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:99:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:135:26: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:147:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:171:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:173:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:177:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:180:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:211:31: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:211:84: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M56457.lean:231:31: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:243:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:243:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:244:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:244:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:245:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:245:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:250:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:250:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:251:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:257:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:257:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:258:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9131/10630] Built Q.M43683 (61s)
+warning: src/Q/M43683.lean:145:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:150:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:153:17: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M43683.lean:153:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:155:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:155:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:168:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:176:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:87:4: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9132/10630] Built Q.M28486 (60s)
+warning: src/Q/M28486.lean:38:48: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:40:48: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M28486.lean:113:45: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:115:48: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M28486.lean:143:45: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:145:48: `if_false` has been deprecated: Use `ite_false` instead
+✔ [9135/10630] Built P.M07535 (74s)
+✔ [9139/10630] Built P.M41432 (75s)
+✔ [9162/10630] Built P.M01877 (92s)
+✔ [9176/10630] Built Q.M57844 (78s)
+⚠ [9177/10630] Built Q.M63779 (95s)
+warning: src/Q/M63779.lean:36:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9193/10630] Replayed P.M44118
+warning: src/P/M44118.lean:48:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9196/10630] Built P.M52546 (107s)
+✔ [9197/10630] Built P.M80111 (104s)
+⚠ [8929/8974] Replayed P.M03765
+warning: src/P/M03765.lean:53:13: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead
+warning: src/P/M03765.lean:69:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8953/8974] Replayed P.M10674
+warning: src/P/M10674.lean:99:0: automatically included section variable(s) unused in theorem `w357961.w903466.w520121`:
+  [v767560 X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8955/8974] Replayed P.M19375
+warning: src/P/M19375.lean:29:0: automatically included section variable(s) unused in theorem `w357961.w903466.w478944.symm`:
+  [v767560 X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M19375.lean:30:0: automatically included section variable(s) unused in theorem `w357961.w903466.w858241`:
+  [v767560 X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M19375.lean:42:0: automatically included section variable(s) unused in theorem `w357961.w903466.w064423`:
+  [v767560 X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8983/9018] Replayed P.M80258
+warning: src/P/M80258.lean:19:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M80258.lean:21:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9048/9058] Replayed P.M19394
+warning: src/P/M19394.lean:70:0: automatically included section variable(s) unused in theorem `w357961.v747052.w442151`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M19394.lean:101:36: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9059/9104] Replayed P.M60539
+warning: src/P/M60539.lean:51:13: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/P/M60539.lean:52:49: This simp argument is unused:
+  v695908
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.inf_insert, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M60539.lean:128:21: This simp argument is unused:
+  w237600
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9082/9104] Replayed P.M53795
+warning: src/P/M53795.lean:26:87: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9090/9104] Replayed P.M23373
+warning: src/P/M23373.lean:33:6: Variable name `ι` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ι
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9115/9147] Replayed P.M27881
+warning: src/P/M27881.lean:34:0: automatically included section variable(s) unused in theorem `w357961.w075803.w757738`:
+  [v767560 Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M27881.lean:35:0: automatically included section variable(s) unused in theorem `w357961.w075803.w222326`:
+  [v767560 Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [v767560 Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9173/9201] Replayed P.M90368
+warning: src/P/M90368.lean:64:15: Variable name `ι` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ι
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9198/9255] Replayed P.M41338
+warning: src/P/M41338.lean:166:5: Variable name `w606335` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w606335
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9227/9255] Replayed P.M49581
+warning: src/P/M49581.lean:354:28: Variable name `w484989` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w484989
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9413/9467] Replayed P.M47331
+warning: src/P/M47331.lean:39:17: Variable name `w484989` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w484989
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9438/9467] Replayed P.M92897
+warning: src/P/M92897.lean:21:0: automatically included section variable(s) unused in theorem `w357961.w080701.w643508`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M92897.lean:54:0: automatically included section variable(s) unused in theorem `w357961.w080701.w811398`:
+  [IsAlgClosed K]
+  hM
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] hM in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9496/9542] Replayed P.M42182
+warning: src/P/M42182.lean:30:5: Variable name `congr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _congr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9499/9542] Replayed P.M52225
+warning: src/P/M52225.lean:25:0: automatically included section variable(s) unused in theorem `w357961.w080701.w882689.w158826`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M52225.lean:25:8: Overlapping instance parameters in `w158826`:
+
+⚠️ There are 2 `[Infinite K]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+⚠ [9507/9542] Replayed P.M25091
+warning: src/P/M25091.lean:39:0: automatically included section variable(s) unused in theorem `w357961.w080701.w342987.w807959`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9628/9678] Replayed P.M53721
+warning: src/P/M53721.lean:42:70: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M53721.lean:42:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [9649/9678] Replayed P.M50673
+warning: src/P/M50673.lean:56:19: This simp argument is unused:
+  v834731
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w744018, w120907, hact]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9652/9678] Replayed P.M26162
+warning: src/P/M26162.lean:26:8: This simp argument is unused:
+  w830422
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M26162.lean:26:17: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w830422]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M26162.lean:34:8: This simp argument is unused:
+  w830422
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9656/9678] Replayed P.M05666
+warning: src/P/M05666.lean:29:8: This simp argument is unused:
+  w830422
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M05666.lean:29:17: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w830422]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9664/9678] Replayed P.M68111
+warning: src/P/M68111.lean:145:17: This simp argument is unused:
+  w830422
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M68111.lean:145:26: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w830422]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9667/9678] Replayed P.M16208
+warning: src/P/M16208.lean:181:10: This simp argument is unused:
+  w830422
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M16208.lean:181:19: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w830422]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9689/9721] Replayed P.M45441
+warning: src/P/M45441.lean:208:48: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9796/9823] Replayed Q.M18194
+warning: src/Q/M18194.lean:28:23: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
+warning: src/Q/M18194.lean:60:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:62:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:128:15: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: src/Q/M18194.lean:175:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/Q/M18194.lean:191:42: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:194:28: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:252:62: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:64: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:70: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:260:57: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum, Nat.cast_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:302:72: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:306:43: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9797/9823] Replayed Q.M31110
+warning: src/Q/M31110.lean:165:14: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M31110.lean:273:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M31110.lean:282:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9798/9823] Replayed Q.M97701
+warning: src/Q/M97701.lean:14:0: automatically included section variable(s) unused in theorem `w548559.w695311`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M97701.lean:47:0: automatically included section variable(s) unused in theorem `w548559.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9805/9823] Replayed P.M44118
+warning: src/P/M44118.lean:48:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9806/9823] Replayed Q.M54411
+warning: src/Q/M54411.lean:22:59: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:26:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:28:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:41:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:42:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:45:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:46:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:47:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:52:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:115:0: automatically included section variable(s) unused in theorem `w548559.w265716.toR`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M54411.lean:120:0: automatically included section variable(s) unused in theorem `w548559.w790130.toI`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9807/9823] Replayed P.M28137
+warning: src/P/M28137.lean:51:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w763942`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:90:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w606670`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:91:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w516864`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:92:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w910113`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:93:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w230301`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:94:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w423200`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:197:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w162881`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:202:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w290997`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:205:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w270185`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:286:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w278581`:
+  [Fact (Nat.Prime p)]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:314:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w651624`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:345:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w566167`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:369:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w073237`:
+  [Fact (Nat.Prime p)]
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:371:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w125098`:
+  [Fact (Nat.Prime p)]
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9812/9823] Replayed P.M62172
+warning: src/P/M62172.lean:27:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w190906.w445809`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:39:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w190906.v692861`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:48:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w190906.w802741`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:58:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w710721.v796371`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:62:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w710721.v681293`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:91:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w160280`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M62172.lean:106:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w402816`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9821/9823] Replayed P.M58801
+warning: src/P/M58801.lean:40:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w930522`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M58801.lean:44:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w856641`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M58801.lean:56:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w952297`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9822/9856] Built P.M56484 (255s)
+✔ [9862/9893] Built P.M38138 (310s)
+⚠ [9868/9893] Replayed Q.M38425
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9878/9893] Replayed Q.M17382
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9881/9893] Replayed Q.M87013
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9882/9915] Replayed P.M77116
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [9884/9915] Replayed P.M25273
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [9887/9915] Replayed P.M56743
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [9888/9915] Replayed P.M76094
+warning: src/P/M76094.lean:183:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [9898/9915] Replayed P.M32581
+warning: src/P/M32581.lean:109:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M32581.lean:109:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [9903/9915] Replayed P.M53093
+warning: src/P/M53093.lean:30:16: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M53093.lean:34:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [9904/9915] Replayed P.M29512
+warning: src/P/M29512.lean:119:43: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M29512.lean:145:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/P/M29512.lean:174:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M29512.lean:193:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:207:65: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9910/9915] Replayed P.M41421
+warning: src/P/M41421.lean:87:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9931/9953] Replayed P.M21355
+warning: src/P/M21355.lean:68:42: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9933/9953] Replayed P.M48890
+warning: src/P/M48890.lean:28:18: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M48890.lean:80:98: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M48890.lean:96:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [9958/9987] Replayed Q.M96161
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [9959/9987] Replayed Q.M65999
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [9964/9987] Replayed Q.M49307
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9966/9987] Replayed Q.M09019
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9967/9987] Replayed Q.M04940
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+⚠ [9971/9987] Replayed Q.M76212
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9973/9987] Replayed Q.M96863
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [9974/9987] Replayed Q.M84779
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9976/9987] Replayed Q.M63675
+warning: src/Q/M63675.lean:12:0: automatically included section variable(s) unused in theorem `w983227.v027222`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9979/9987] Replayed P.M78752
+warning: src/P/M78752.lean:47:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M78752.lean:47:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [9986/10026] Replayed P.M27676
+warning: src/P/M27676.lean:220:88: This simp argument is unused:
+  Nat.succ_le_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [m, o.le, o, o.not_ge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9995/10026] Replayed P.M77173
+warning: src/P/M77173.lean:145:115: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+⚠ [10048/10066] Replayed P.M44252
+warning: src/P/M44252.lean:85:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:87:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:87:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:96:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:99:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M44252.lean:99:27: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:99:45: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:100:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M44252.lean:100:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M44252.lean:199:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M44252.lean:203:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [10050/10066] Replayed P.M77604
+warning: src/P/M77604.lean:30:49: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [10052/10066] Replayed P.M61698
+warning: src/P/M61698.lean:83:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M61698.lean:99:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [10116/10149] Replayed P.M89301
+warning: src/P/M89301.lean:26:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:26:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M89301.lean:32:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:32:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:32:75: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M89301.lean:103:103: exponent 1020 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [10117/10149] Replayed P.M22157
+warning: src/P/M22157.lean:48:4: exponent 1030 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [10132/10149] Replayed P.M22577
+warning: src/P/M22577.lean:27:0: automatically included section variable(s) unused in theorem `w357961.w080086.w707953`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:30:0: automatically included section variable(s) unused in theorem `w357961.w080086.w523517`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:41:0: automatically included section variable(s) unused in theorem `w357961.w080086.w421486`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:42:12: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10228/10229] Replayed P.M59042
+warning: src/P/M59042.lean:55:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [10368/10381] Replayed P.M17822
+warning: src/P/M17822.lean:68:0: automatically included section variable(s) unused in theorem `w357961.v174784.w585881.w565240`:
+  [DecidableEq ρ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ρ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [10410/10420] Replayed P.M16707
+warning: src/P/M16707.lean:106:42: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10411/10420] Replayed P.M24852
+warning: src/P/M24852.lean:13:0: Definition `w357961.v174784.w745815` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [10475/10500] Replayed P.M98607
+warning: src/P/M98607.lean:33:63: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10506/10516] Replayed P.M74161
+warning: src/P/M74161.lean:16:89: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [10515/10528] Built P.M14770 (374s)
+⚠ [10543/10557] Replayed P.M49599
+warning: src/P/M49599.lean:20:17: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M49599.lean:21:38: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M49599.lean:65:17: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M49599.lean:94:101: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10554/10557] Replayed P.M42804
+warning: src/P/M42804.lean:122:77: Variable name `w081907` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w081907
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10592/10597] Built P.M47935 (282s)
+warning: src/P/M47935.lean:69:39: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M47935.lean:74:39: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [10593/10598] Built P.M71087 (195s)
+✔ [10594/10598] Built P.M54543 (252s)
+✔ [10596/10599] Built P.M27980 (308s)
+✔ [10597/10624] Built P.M87777 (290s)
+⚠ [10598/10624] Replayed Q.M28486
+warning: src/Q/M28486.lean:38:48: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:40:48: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M28486.lean:113:45: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:115:48: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M28486.lean:143:45: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M28486.lean:145:48: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [10599/10624] Replayed Q.M15210
+warning: src/Q/M15210.lean:103:22: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M15210.lean:150:24: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M15210.lean:212:32: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [10600/10624] Replayed Q.M56457
+warning: src/Q/M56457.lean:92:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:92:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:99:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:135:26: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:147:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:171:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:173:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:177:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:180:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:211:31: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:211:84: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M56457.lean:231:31: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M56457.lean:243:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:243:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:244:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:244:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:245:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:245:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:250:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:250:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:251:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M56457.lean:257:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:257:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M56457.lean:258:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [10602/10624] Replayed Q.M49862
+warning: src/Q/M49862.lean:17:48: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49862.lean:58:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M49862.lean:59:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M49862.lean:34:84: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10603/10624] Replayed Q.M85062
+warning: src/Q/M85062.lean:85:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [10604/10624] Replayed Q.M38002
+warning: src/Q/M38002.lean:168:71: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M38002.lean:169:42: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M38002.lean:170:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [10605/10624] Replayed Q.M43683
+warning: src/Q/M43683.lean:145:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:150:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:153:17: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M43683.lean:153:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:155:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:155:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:168:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M43683.lean:176:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M43683.lean:87:4: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10606/10624] Replayed Q.M63779
+warning: src/Q/M63779.lean:36:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [10612/10624] Built P.M57941 (186s)
+✔ [10613/10625] Built P.M95527 (342s)
+✔ [10614/10626] Built P.M83699 (223s)
+⚠ [10615/10626] Built P.M23309 (319s)
+warning: src/P/M23309.lean:46:57: Variable name `F` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _F
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [10616/10627] Built P.M39454 (271s)
+✔ [10617/10627] Built P.M19983 (256s)
+✔ [10618/10627] Built P.M11848 (274s)
+✔ [10619/10627] Built P.M35199 (524s)
+✔ [10621/10630] Built P.M98778 (526s)
+✔ [10622/10630] Built P.M44363 (531s)
+✔ [10623/10630] Built P.M47063 (633s)
+✔ [10624/10630] Built P.M69616 (512s)
+✔ [10625/10630] Built P.M31223 (445s)
+⚠ [10626/10630] Built P.M50729 (424s)
+warning: src/P/M50729.lean:44:0: automatically included section variable(s) unused in theorem `w439130.w906888.w580484`:
+  [NumberField 𝔽]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField 𝔽] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M50729.lean:49:0: automatically included section variable(s) unused in theorem `w439130.w906888.w207995`:
+  [NumberField 𝔽]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField 𝔽] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M50729.lean:55:0: automatically included section variable(s) unused in theorem `w439130.w906888.w308732`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M50729.lean:64:0: automatically included section variable(s) unused in theorem `w439130.w906888.w475155`:
+  [NumberField 𝔽]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField 𝔽] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [10627/10630] Built P.M34801 (441s)
+✔ [10628/10630] Built P.M03917 (359s)
+✔ [10629/10630] Built P.M88399 (379s)
+✔ [10630/10630] Built P.M30167 (520s)
+Build completed successfully (10630 jobs).

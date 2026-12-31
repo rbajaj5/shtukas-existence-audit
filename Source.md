@@ -100,3 +100,11 @@ The local disk budget required removing completed `.setup.json` inputs under the
 ```bash
 python3 "$AUDIT/source_identity.py" | diff -u "$AUDIT/source-identity.txt" -
 ```
+
+### Result of the three-root build
+
+The [last Lake build](existence-build.log) ended successfully with 10,630 jobs, including reused prerequisites. All 1,707 original project modules in the three-root import union have both an output and a Lake trace. This includes the entire source needed for the numerical Frobenius replacement, even though some declarations in those modules are unused by the proof. The build logs contain warnings, including unused section variables and deprecations. Intermediate attempts were interrupted during memory pressure. The successful run reused completed builds.
+
+The [source inventory](inventory.txt) counted 216,817 lines and found no lexical hits for the listed audit tokens in the import union. A text search is a preliminary check. The per-theorem axiom queries and [separate replay](Export.md) carry the evidence for what the proof actually uses.
+
+The local verification targets existence. The rest of the full release beyond those imports has no local rebuild claim here.
