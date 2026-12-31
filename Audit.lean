@@ -30,6 +30,14 @@ theorem preserved (A : v746865) :
     A.w905805.tow058570 = A.tow058570 ∧ A.w905805.pl = A.pl ∧
     @v746865.w199037 A.w905805 = @v746865.w199037 A := ⟨rfl, rfl, rfl⟩
 
+-- The replacement conclusion keeps the data, including the actions at primes.
+-- HEq permits dependent field types which mention the underlying object.
+theorem replacement (A : v746865) :
+    ∃ B : v746865, w347031 B ∧ B.tow058570 = A.tow058570 ∧
+      HEq B.pl A.pl ∧ HEq (@v746865.w199037 B) (@v746865.w199037 A) ∧
+      HEq B.w167406 A.w167406 :=
+  ⟨A.w905805, w391135 A, rfl, HEq.rfl, HEq.rfl, HEq.rfl⟩
+
 theorem exists_expanded : ∃ A : v746865, w347031 A := w487609 arithmetic
 
 -- The exact subterm supplied to the downstream consumer, isolated from that consumer.
@@ -70,6 +78,7 @@ theorem exists_original : ∃ A : v746865, w347031 A :=
 #print axioms arithmetic
 #print axioms frobenius_test
 #print axioms preserved
+#print axioms replacement
 #print axioms exists_expanded
 #print axioms exists_original
 

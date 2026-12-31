@@ -34,13 +34,15 @@ lake build +P.M91195
 lake env lean "$here/Bound.lean" | tee bound.log
 lake build +P.M19771
 lake env lean "$here/FlatCheck.lean" | tee flat.log
+lake build +P.M27339
+lake env lean "$here/HeightsCheck.lean" | tee heights.log
 lake build +P.M14770 +P.M27266 +P.M30167 2>&1 | tee existence-build.log
 lake env lean "$here/Audit.lean" | tee existence.log
 # Fail if any printed axiom list contains unexpected declarations.
 python3 - <<'PY'
 import re
 from pathlib import Path
-for log, target in [('lower.log','zero_phase_exponent'),('bound.log','exact_lower_bound'),('flat.log','family'),('existence.log','exists_original')]:
+for log, target in [('lower.log','zero_phase_exponent'),('bound.log','exact_lower_bound'),('flat.log','family'),('heights.log','simultaneous_heights'),('existence.log','exists_original')]:
     s=Path(log).read_text()
     rows=re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]",s)
     allowed={'propext','Classical.choice','Quot.sound'}

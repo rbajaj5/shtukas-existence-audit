@@ -51,6 +51,8 @@ lake build +P.M91195
 lake env lean "$AUDIT/Bound.lean"
 lake build +P.M19771
 lake env lean "$AUDIT/FlatCheck.lean"
+lake build +P.M27339
+lake env lean "$AUDIT/HeightsCheck.lean"
 lake build +P.M14770 +P.M27266 +P.M30167
 lake env lean "$AUDIT/Lower.lean"
 lake env lean "$AUDIT/Audit.lean"
