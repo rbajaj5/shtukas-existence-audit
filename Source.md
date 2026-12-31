@@ -1,0 +1,70 @@
+# Recovering the original statement and proof
+
+[Original project 13](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original) · [MIT hashes](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/logs/tarballs.sha256) · [Local status](STATUS.md)
+
+## Original declarations
+
+The following excerpts are from the December 12 source. The first block is in namespace `w357961`, at `src/P/M32970.lean` lines 11–30. The second is in namespace `w357961.v810778`, at `src/P/M91195.lean` lines 10–11. The paper omits the formula for the approximation predicate. Its negation occurs **inside** the quantified lower bound.
+
+```lean
+def w747749 (N : ℕ) (x : Fin 4 → Fin (2 ^ N)) : ℤ :=
+  if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+
+structure w737099 (N : ℕ) where
+  p : ℕ
+  hp : p ≤ N
+  h : ℕ
+  table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType
+
+noncomputable def w737099.v080867 {N : ℕ} (t : w737099 N) (x : Fin 4 → Fin (2 ^ N)) : ℝ :=
+  (∑ w951961, ∑ i₂₃, ∑ w081904, ∑ w499664, (t.table 0 (x 0) w951961 w081904 : ℝ) * (t.table 1 (x 1) w951961 w499664 : ℝ) *
+    (t.table 2 (x 2) i₂₃ w499664 : ℝ) * (t.table 3 (x 3) i₂₃ w081904 : ℝ)) / 2 ^ t.h
+
+def w746401 (N J : ℕ) (θ acc : ℝ) : Prop :=
+  ∃ (t : Fin J → w737099 N) (Z : (Fin 4 → Fin (2 ^ N)) → ℤ), ∀ x,
+    |θ * w747749 N x - ∑ j, (t j).v080867 x - Z x| ≤ acc
+
+def w026558 : Prop :=
+  ∃ (δ : ℝ) (C : ℕ), 0 < δ ∧ ∃ᶠ N : ℕ in Filter.atTop, ∀ J : ℕ, (J : ℝ) ≤ 2 ^ (δ * N) →
+    ¬ w746401 N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
+```
+
+```lean
+theorem w423685 : w026558 :=
+  Classical.byContradiction fun h => v211985 (v816579.w091369 h) (v816579.w761452 h)
+```
+
+[Flat.md](Flat.md) unpacks this proof. The shared table of integers permits a different carry at every input. All four tables and the two exponents belong to each term. No normalization factor other than the dyadic denominator is present.
+
+## Rebuild from the pinned archives
+
+Save the audit directory as `AUDIT` before changing directories. On Linux with elan, Bash, Python 3, curl, sha256sum and GNU tar, the following starts with a fresh directory.
+
+```bash
+export AUDIT="$PWD"
+work=$(mktemp -d)
+cd "$work"
+bash "$AUDIT/reproduce.sh"
+```
+
+The [script](reproduce.sh) runs the finite controls, downloads and checks all 14 [hashes](tarballs.sha256), extracts the archives, compares the source and import tables, prints both blocks and builds the three existence imports with Lean 4.34.1. It runs [Lower.lean](Lower.lean) first and [Audit.lean](Audit.lean) after the full build. The latter adds a stand-alone theorem for the subterm supplied to the consumer in M30189. It also tests definitional preservation of the underlying model, local places and specialization under replacement. Its test and the [proof export replay](Export.md) are separate procedures. Check the [status](STATUS.md) before attributing a completed run to this audit.
+
+**Local build settings.** The supplied manifest pins Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. Here git fetch failed, so the nine package trees were unpacked from GitHub codeload tarballs at each manifest revision. An extra Lake JSON file selected those directories, with the original source, manifest and toolchain entries unchanged. For that layout, after placing each package under `.lake/packages/NAME`, run these commands in the project directory.
+
+```bash
+python3 - <<'PY'
+import json, pathlib
+m = json.load(open('lake-manifest.json'))
+for p in m['packages']:
+    p.update(type='path', dir=str(pathlib.Path('.lake/packages',p['name']).resolve()))
+pathlib.Path('local.json').write_text(json.dumps(m))
+PY
+export LEAN_NUM_THREADS=2
+lake --packages=local.json exe cache get
+lake --packages=local.json build +P.M32970
+lake --packages=local.json env lean "$AUDIT/Lower.lean"
+lake --packages=local.json build +P.M91195 +P.M19771 +P.M27339 +P.M27266 +P.M30167 +P.M14770
+lake --packages=local.json env lean "$AUDIT/Audit.lean"
+```
+
+The old [build log](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/logs/build.log) and [axiom output](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/logs/axioms.log) are external checks on the full project. MIT's two axiom queries name later theorems. This audit uses the exported subgraph for finer resolution.

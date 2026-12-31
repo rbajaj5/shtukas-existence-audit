@@ -1,0 +1,10 @@
+def w357961.w746401 : ℕ → ℕ → ℝ → ℝ → Prop :=
+fun N J θ acc => ∃ t Z, ∀ (x : Fin 4 → Fin (2 ^ N)), |θ * ↑(w747749 N x) - ∑ j, (t j).v080867 x - ↑(Z x)| ≤ acc
+def w357961.w026558 : Prop :=
+∃ δ C,
+  0 < δ ∧
+    ∃ᶠ (N : ℕ) in Filter.atTop, ∀ (J : ℕ), ↑J ≤ 2 ^ (δ * ↑N) → ¬w746401 N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
+'_private._stdin.0.ExistenceAudit.cycle_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.zero_phase_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,8 +1,8 @@
 # Shtukas over Spec ℤ · existence audit
 
-**Working audit, 31 December 2026.** [Build status](STATUS.md) · [Proof graph](Export.md) · [Tensor argument](Flat.md) · [Heights](Heights.md) · [Frobenius](Frobenius.md) · [Finite comparisons](COMPARISON.md)
+**Working audit, 31 December 2026.** [Build status](STATUS.md) · [Exact Lean source](Source.md) · [Proof graph](Export.md) · [Tensor argument](Flat.md) · [Heights](Heights.md) · [Frobenius](Frobenius.md) · [Finite comparisons](COMPARISON.md)
 
-The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports.
+The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports. [Nanoda](nanoda.log) checked 98,372 declarations in the exported proof dependencies locally. The independent source rebuild is partial.
 
 ## Findings
 
@@ -48,4 +48,4 @@ lake env lean "$AUDIT/Lower.lean"
 lake env lean "$AUDIT/Audit.lean"
 ```
 
-The Lean checks are under development until the build status records a successful run.
+The [source recovery guide](Source.md) includes a script to fetch the pinned archives. The four predicate checks passed on Lean 4.34.1. Read the [status](STATUS.md) separately for the existence check.

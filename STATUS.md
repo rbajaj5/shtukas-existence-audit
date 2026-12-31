@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 18:37 UTC
+2026-12-31 18:42 UTC
 
-**208 of 1707 project modules** have local compiled outputs in the existence import graph. This count excludes Mathlib. A compiled module may contain unused declarations.
+**222 of 1707 project modules** have local compiled outputs in the existence import graph. This count excludes Mathlib. A compiled module may contain unused declarations.
 
 | Milestone | Local output |
 |---|---|
@@ -14,10 +14,10 @@
 | P.M27266 · Arithmetic construction | pending |
 | P.M30167 · Frobenius replacement | pending |
 
-The local source build is in progress. The separate existence theorem and its axiom report are pending. The archive checks, module inventory and finite Python controls passed.
+Lean 4.34.1 compiled the original P.M32970. All four [predicate checks](Lower.lean) passed, including the zero-exponent test. See [local output](lower.log). The source rebuild is incomplete. The separate Audit.lean run is pending. The archive checks, module inventory and finite Python controls passed.
 
-The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. This is a dependency check on the original MIT export.
+The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. Nanoda [rechecked all 98,372 declarations](nanoda.log) in this selection locally. It exited 0 with just propext, Classical.choice and Quot.sound. A second run isolates the literal composition as one additional theorem.
 
-Errors observed in the running build log so far: 0.
+Build log error count is 0. Earlier attempts were interrupted during sustained memory pressure. The count only covers emitted diagnostics.
 
 [Audit and dependency graph](README.md) · [Independent MIT records for the original release](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html)

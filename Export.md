@@ -43,3 +43,18 @@ zstdcat slice.zst | RAYON_NUM_THREADS=2 nanoda_bin "$AUDIT/nanoda.json"
 ```
 
 The checker here is the Linux x86-64 binary shipped with Lean 4.36.0, SHA-256 `8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8`. The source project itself uses Lean 4.34.1.
+
+**Local result.** The first replay exited 0. [Nanoda](nanoda.log) checked **98,372 declarations** in the three-root closure. The graph has fewer blocks because inductive families are grouped. The slice contains 20,816,575 expressions and its uncompressed SHA-256 is `f7becf86dc7b5128199b3163f1c4b67891cf21f18aafb20f02d89adb26ad9ed8`. The pretty-printer can repeat generated variable names. For the distinct roles of θ and acc see [Lean's own printout](lower.log). This type-check uses the original exported proof terms. It is independent of a new source build.
+
+## Replaying the actual composition
+
+The [subterm report](subterm.txt) locates the unique application of `w487609` in the proof of `w282740`. The conclusion is the consequent of `w963912`. These expressions already occur in the original input at 45,192,955 and 20,725,347 respectively. This second pass retains just eight more expression records, and appends one theorem under a new name. It introduces no hypotheses or axioms. The enclosing theorem stays outside the slice.
+
+```bash
+python3 "$AUDIT/subterm.py" | diff -u "$AUDIT/subterm.txt" -
+zstdcat original.zst | python3 "$AUDIT/slice.py" --compose | zstd -T1 -2 -q > compose.zst
+zstdcat compose.zst | sha256sum
+zstdcat compose.zst | nanoda_bin "$AUDIT/compose.json"
+```
+
+The composed slice's uncompressed SHA-256 is `9bf0bbd769b87c3f2f08bed7e952e9082dc8a709f62578a8d18d1537053006b0`. See [status](STATUS.md) for the checker result.
