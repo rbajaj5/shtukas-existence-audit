@@ -1,0 +1,31 @@
+theorem w357961.w811547 : ∀ (m : v827334), Nonempty v746865 :=
+fun m =>
+  match w915910.w347637 m.w879574 with
+  | Nonempty.intro m' =>
+    match w915910.w457598 m' with
+    | Nonempty.intro P =>
+      match w722610.w912216 P with
+      | Nonempty.intro Z => v359527.w606551 Z
+theorem w357961.v746865.w626813 : ∀ (self : v746865) {ρ : Type} [inst : Fintype ρ] [inst_1 : DecidableEq ρ] (n : ℕ)
+  (U : ρ → self.M.Sub Unit) (v : Matrix ρ (Fin n) ℤ) (S : ℕ → self.M.Sub ρ),
+  (∀ (j : ρ), U j ∈ self.v160903) →
+    S 0 = w904492.w264436 U →
+      (∀ (i : Fin n), S (↑i + 1) = S ↑i ⊔ v747052.Sub.v345744 (fun j => ↑(v j i)) ⊤) →
+        S n = ⊤ →
+          ∃ w,
+            w492976 (Matrix.fromCols 1 v)
+                (Sum.elim (fun j => w322504.w553964 (U j)) fun i =>
+                  w322504.w553964 (S (↑i + 1)) - w322504.w553964 (S ↑i))
+                w ∧
+              ∑' (ℓ : Nat.Primes),
+                  ENNReal.ofReal (Real.log ↑↑ℓ) *
+                    ∑ i,
+                      (self.pl ℓ).T.rel ((self.w199037 ℓ) (S (↑i + 1)))
+                        ((self.w199037 ℓ) (S ↑i) ⊔ v747052.Sub.v345744 (fun j => v j i) (self.pl ℓ).T.o) ≤
+                ENNReal.ofReal (w082968 (Matrix.fromCols 1 v) w) :=
+<not imported>
+'w357961.v359527.w909562' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.w811547' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.arithmetic_from_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.arithmetic_alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.ExistenceAudit.reduction_error' depends on axioms: [propext, Classical.choice, Quot.sound]

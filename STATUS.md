@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 19:35 UTC
+2026-12-31 19:40 UTC
 
-**1503 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
+**1610 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
@@ -11,9 +11,9 @@
 | P.M16933 · Four-point to flat | 83 / 83 | present |
 | P.M19771 · Liouville implication | 131 / 131 | present |
 | P.M27339 · Binary construction | 639 / 639 | present |
-| P.M14770 · Binary existence | 1452 / 1593 | pending |
+| P.M14770 · Binary existence | 1557 / 1593 | pending |
 | P.M27266 · Arithmetic construction | 424 / 424 | present |
-| P.M30167 · Frobenius replacement | 852 / 1055 | pending |
+| P.M30167 · Frobenius replacement | 959 / 1055 | pending |
 
 ## Lean 4.34.1 source build
 
@@ -24,6 +24,8 @@ The original P.M91195 build and [lower-bound check](Bound.lean) passed. See the 
 Lean also accepted the [refined Liouville statement](FlatCheck.lean) preserving the comparison property of the selected flat. See the [axiom log](flat-check.log).
 
 The [simultaneous height check](HeightsCheck.lean) passed, including the construction of a binary model with the same global and local heights. See [Lean output](heights-check.log).
+
+[Arithmetic existence](ArithmeticCheck.lean) passed without the replacement step. See [the original construction and axiom output](arithmetic.log).
 
 The source rebuild is incomplete. The separate Audit.lean run is pending.
 
