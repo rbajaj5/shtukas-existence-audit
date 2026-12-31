@@ -99,6 +99,41 @@ $$
 
 If every $p_j$ equals the same $p$, the left side is at most $JD$. Consequently $J\ge D/((C+5)N+3)$, which also holds trivially when $J>D$. This proves the common-split analogue for every fixed $0<\delta<1$ and all sufficiently large $N$. **The original quantifiers allow different splits.** Just two values $p_1=0,p_2=N$ make both sums at least $D^2$. They demonstrate the limitation of this rank argument, without exhibiting a two-term approximation.
 
+### A packing bound at every positive signal exponent
+
+The preceding estimate uses worst-case accumulation of errors in a subset sum. A shorter selection of columns and a Hamming-distance argument give an independent bound even at $C=1$. For $N\ge4$ and any positive integer $C$, a successful approximation with $J\le D$ satisfies
+
+$$
+\min\left(\sum_j 2^{2(N-p_j)},\ \sum_j 2^{2p_j}\right)
+\ \ge\ \frac{D^2}{128((C+5)N+2)} .
+$$
+
+In particular, with a common split $J\ge D/(128((C+5)N+2))$. For $C\ge3$ the preceding constants are better. Neither bound requires an a priori bound on the integers in the approximation.
+
+**Proof.** Assume $J\le D$. The common-split conclusion holds trivially for $J>D$. Put $m=D^2$ and $q=m/16\ge16$. After the same permutation and scaling, restrict to a principal $q\times q$ block $A$. Its entries have absolute value at most $2^H$ for $H=(C+3)N$, and
+
+$$
+A=I_q/2+Z'+E,\qquad Z'\text{ integral},\qquad |E_{ij}|\le\frac{1}{2\sqrt m}.
+$$
+
+Indeed $2^{CN-1}$ is integral and the scaled error is at most $2^{-CN-1}$. For uniform independent bits $x\in\{0,1\}^q$ set $r(x)=E(x-\mathbf 1/2)$. Independence gives
+
+$$
+\mathbb E\,\|r(x)\|_2^2=\tfrac14\|E\|_F^2\le\frac{q^2}{16m}=\frac{q}{256}.
+$$
+
+At least half the words have $\|r(x)\|_2^2\le q/128$. Greedily choose from these words, removing a Hamming ball of radius $q/4$ after each choice. Such a ball has size at most $3^{q/4}(1+1/3)^q\le 2^{13q/16}$, by weighting the binomial sum by $3^{-k}$ and using $3^{12}>2^{19}$. There are therefore at least $2^{3q/16-1}\ge 2^{q/8}$ chosen words.
+
+For two distinct chosen words $x,y$, at least $q/4$ coordinates of $(I_q/2+Z')(x-y)$ are half-integers of absolute value at least $1/2$. The Euclidean norm is at least $\sqrt q/4$. Subtracting the bound $2\sqrt{q/128}$ on $\|r(x)-r(y)\|_2$ leaves more than $\sqrt q/16$. Hence $Ax,Ay$ have sup-norm distance at least $1/16$.
+
+All these points lie in a ball of radius $q2^H$ in the column space. Packing open balls of radius $1/32$ in that space, of real dimension $d$, gives
+
+$$
+2^{q/8}\le(1+32q2^H)^d\le 2^{((C+5)N+2)d}.
+$$
+
+The full matrix has rank at least $d$. Applying the two cut upper bounds proves the estimate for $J\le D$. This argument is independent of the released proof and has not been formalized in Lean.
+
 ## From separation to the plane
 
 1. **Comparison.** M64375 lines 44–59, 79–82 and 134–141 define signed restriction modulo integers, the threshold class $O$, the asymptotic order `w451035` and monotonicity `v974137` for nonzero integral tensors. The quantifiers are $\forall\eta>0\ \exists n_0\in O\ \forall C\ge1\ \forall n\ge n_0(C)\ \forall\theta\in\mathbb R\ \exists J\le e^{\eta n}$ and a decomposition of the tensor powers at error $e^{-Cn}$. Here $O$ abbreviates its set of real-valued functions. In `w873584` (M82827 lines 30–32), $O$ permits every function. A threshold may be chosen after $\eta$ and before the rate, power and phase.
