@@ -1,0 +1,4 @@
+Archive hashes verified: 14
+Exact project-13 files matched: 3179
+Lean source files with no additional .lean files in src: 3176
+All module hashes in the existence inventory matched.

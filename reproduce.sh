@@ -17,6 +17,7 @@ while read -r hash tarfile; do
 done < "$data/tarballs.sha256"
 sha256sum -c "$data/tarballs.sha256"
 for file in Arithmetic_part*of14.tar.gz; do tar -xzf "$file"; done
+python3 "$here/source_identity.py" | diff -u "$data/source-identity.txt" -
 cd Arithmetic/project-13
 python3 "$here/inventory.py" reproduced | tee reproduced.txt
 diff -u "$data/modules.tsv" reproduced/modules.tsv

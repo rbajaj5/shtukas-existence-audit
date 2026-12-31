@@ -92,3 +92,11 @@ LEAN_NUM_THREADS=1 lake --packages=local.json env lean "$AUDIT/Audit.lean"
 The [modular build log](modules-build.log) ends with 10,377 Lake jobs and covers the pass that brought the cumulative local total to 1,681 project modules.
 
 The local disk budget required removing completed `.setup.json` inputs under the project's `.lake/build/ir` tree after their corresponding Lake traces had been written. They are regenerated as needed. The public [inventory](compiled.tsv) reports hashes of the compiled modules separately from the [source hashes](modules.tsv).
+
+### Source integrity
+
+[The archive comparison](source-identity.txt) checks 3,179 extracted files byte-for-byte, including 3,176 Lean sources and the three configuration files. The count includes `src/Main.lean`, the aggregator. MIT's 3,175-module count concerns the full solution imports. Only the 1,707 modules reachable from the three existence roots are in this audit's import inventory. The check also rejects additional Lean sources under `src`. From the parent of `Arithmetic`, with the tarballs present, run
+
+```bash
+python3 "$AUDIT/source_identity.py" | diff -u "$AUDIT/source-identity.txt" -
+```
