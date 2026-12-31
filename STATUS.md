@@ -1,19 +1,19 @@
 # Local verification status
 
-2026-12-31 19:02 UTC
+2026-12-31 19:06 UTC
 
-**528 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
+**539 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
 | P.M32970 · Predicate | 1 / 1 | present |
 | P.M91195 · Lower bound | 342 / 342 | present |
 | P.M16933 · Four-point to flat | 83 / 83 | present |
-| P.M19771 · Liouville implication | 103 / 131 | pending |
-| P.M27339 · Binary construction | 241 / 639 | pending |
-| P.M14770 · Binary existence | 521 / 1593 | pending |
+| P.M19771 · Liouville implication | 108 / 131 | pending |
+| P.M27339 · Binary construction | 247 / 639 | pending |
+| P.M14770 · Binary existence | 527 / 1593 | pending |
 | P.M27266 · Arithmetic construction | 118 / 424 | pending |
-| P.M30167 · Frobenius replacement | 167 / 1055 | pending |
+| P.M30167 · Frobenius replacement | 172 / 1055 | pending |
 
 ## Lean 4.34.1 source build
 
