@@ -40,7 +40,7 @@ theorem w423685 : w026558 :=
 
 ## Rebuild from the pinned archives
 
-Save the audit directory as `AUDIT` before changing directories. On Linux with elan, Bash, Python 3, curl, sha256sum and GNU tar, the following starts with a fresh directory.
+Save the audit directory as `AUDIT` before changing directories. On Linux with elan, Bash, Python 3.9 or later, curl, sha256sum and GNU tar, the following starts with a fresh directory.
 
 ```bash
 export AUDIT="$PWD"
@@ -49,7 +49,7 @@ cd "$work"
 bash "$AUDIT/reproduce.sh"
 ```
 
-The [script](reproduce.sh) runs the finite controls, downloads and checks all 14 [hashes](tarballs.sha256), extracts the archives, compares the source and import tables, prints both blocks and builds the three existence imports with Lean 4.34.1. It checks [the one-bit identity](LastBit.lean), then [Lower.lean](Lower.lean) and [Bound.lean](Bound.lean) at the corresponding build milestones and [Audit.lean](Audit.lean) after the three-root build. The latter adds a stand-alone theorem for the subterm supplied to the consumer in M30189. It also tests definitional preservation of the underlying model, local places and specialization under replacement. Its test and the [proof export replay](Export.md) are separate procedures. Check the [status](STATUS.md) before attributing a completed run to this audit.
+The [script](reproduce.sh) runs the finite controls, downloads and checks all 14 [hashes](tarballs.sha256), extracts the archives, compares the source and import tables, prints both blocks and builds the three existence imports with Lean 4.34.1. It checks [the one-bit identity](LastBit.lean), then [Lower.lean](Lower.lean) and [Bound.lean](Bound.lean) at the corresponding build milestones and [Audit.lean](Audit.lean) after the three-root build. Between these steps [FlatCheck.lean](FlatCheck.lean) retains the comparison field of the chosen flat, [HeightsCheck.lean](HeightsCheck.lean) checks the order of quantifiers in the height argument and [ArithmeticCheck.lean](ArithmeticCheck.lean) isolates (A1)–(A6) before replacement. The last file in the run, Audit.lean, adds a stand-alone theorem for the subterm supplied to the consumer in M30189. It also tests definitional preservation of the underlying model, local places and specialization under replacement. Its test and the [proof export replay](Export.md) are separate procedures. Check the [status](STATUS.md) before attributing a completed run to this audit.
 
 **Local build settings.** The supplied manifest pins Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. Here git fetch failed, so the nine package trees were unpacked from GitHub codeload tarballs at each manifest revision. An extra Lake JSON file selected those directories, with the original source, manifest and toolchain entries unchanged. For that layout, after placing each package under `.lake/packages/NAME`, run these commands in the project directory.
 

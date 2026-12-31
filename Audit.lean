@@ -46,11 +46,21 @@ theorem exists_original : ∃ A : v746865, w347031 A :=
 
 #print w357961.v810778.w423685
 #print w357961.w873584
+#print w357961.w303269
+#check w357961.Flat.v951689
+#print w357961.w039973
+#check w357961.w303269.w549186
 #print w357961.w026558.w549186
 #print w357961.v174784.v452872
+#print w439130.G.w148654
 #print w357961.w811547
 #print w439130.w906888.w347031
+#print w357961.v746865.w905805
+#print w439130.w906888.w391135
 #print w439130.w906888.w487609
+#print replacement
+#print exists_expanded
+#print exists_original
 #print axioms w357961.v816579.w091369
 #print axioms w357961.v816579.w761452
 #print axioms w357961.v810778.v211985
