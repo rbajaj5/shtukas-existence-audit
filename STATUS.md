@@ -1,6 +1,6 @@
 # Local verification status
 
-2026-12-31 19:55 UTC
+2026-12-31 20:00 UTC
 
 **1683 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
