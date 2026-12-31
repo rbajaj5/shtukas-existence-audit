@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 22:06 UTC
+2026-12-31 22:11 UTC
 
-**1704 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
+**1705 of 1707 project modules** have local compiled outputs in the existence import graph. The [compiled module list](compiled.tsv) records the local public .olean files with completed Lake traces. Their hashes identify this run only. Counts exclude Mathlib. Rows overlap because modules share imports.
 
 | Milestone | Compiled / needed | Target module |
 |---|---:|---|
@@ -13,9 +13,9 @@
 | P.M27339 · Binary construction | 639 / 639 | present |
 | P.M14770 · Binary existence | 1593 / 1593 | present |
 | P.M27266 · Arithmetic construction | 424 / 424 | present |
-| P.M30167 · Frobenius replacement | 1052 / 1055 | pending |
+| P.M30167 · Frobenius replacement | 1053 / 1055 | pending |
 
-Pending project files include `P.M03917`, `P.M30167`, `P.M88399`.
+Pending project files include `P.M30167`, `P.M88399`.
 
 ## Lean 4.34.1 source build
 
@@ -39,4 +39,4 @@ The [export scan](Export.md) found 95,439 blocks in the three-root closure and e
 
 [Audit and dependency graph](README.md) · [Independent MIT records for the original release](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html)
 
-Lake has prepared inputs for P.M03917. They count as completed only after the compiled output and trace are both present.
+Lake has prepared inputs for P.M88399. They count as completed only after the compiled output and trace are both present.
