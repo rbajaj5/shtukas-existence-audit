@@ -1,0 +1,45 @@
+# Dependency audit of the original proof terms
+
+The raw data are the [MIT release export](https://math.mit.edu/~drew/alpoge-anon-claude/release/exports/project-13/AbcInequalityFieldsProved.solution.ndjson.zst) linked in the [original-release report](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/index.html). The larger proof is a container for this audit. We take just three roots from the existence subterm inside `P.M30189` lines 22–23.
+
+```lean
+w439130.w906888.w487609 (w439130.G.w148654.elim w357961.w811547)
+```
+
+The three release constants and their transitive dependencies occupy **95,439 declaration blocks and 3,163,518 directed edges** including standard libraries. The conditional consumer `w014521` takes further hypotheses in addition to existence. The enclosing theorem `w282740` uses all three roots. It lies outside their dependency closure.
+
+## Reading the results
+
+* [Reachability and axiom table](reach.tsv) gives separate closures. The last column tests reachability of the support integral theorem in M11587. The exported lower bound, its proof and both Liouville implications have no such dependency. The local-height construction `w994856` does. The global input `w786512` by itself does not.
+* [Shortest paths](paths.txt) run from consumer to prerequisite. For example the route from the local-height theorem to the support identity passes through the actual Liouville estimate `w101044`. This is evidence from expressions, beyond the existence of module imports.
+* [Full graph](proof-graph.jsonl.gz) is gzip-compressed JSON Lines. Each row is `[block_id, kind, fully_qualified_names, type_dependency_ids, value_dependency_ids]`. IDs are zero-based declaration-block positions in the full export, so there are gaps. Inductives, their constructors, and recursors are grouped together. The last list includes recursor rules. Self-edges within a block are removed. Reachability counts use the union of both lists. The export includes generated proof helpers.
+* The input contained 53,851,060 expression records and 165,047 declaration blocks, including just three axiom declarations. All three roots reach exactly `propext`, `Classical.choice`, and `Quot.sound`. This is an independently computed reference graph on MIT's published proof terms. Parsing it does not type-check those terms or tie them byte-for-byte to a new compilation. See the separate [status](STATUS.md) for local kernel work.
+
+## Reproduce the graph
+
+Use a fresh directory. Set `AUDIT` to the absolute path of this audit. Python 3 with `orjson`, curl, zstd and Bash are required. The first script also writes a large scratch expression array.
+
+```bash
+set -euo pipefail
+python3 -m pip install orjson
+url=https://math.mit.edu/~drew/alpoge-anon-claude/release/exports/project-13
+curl -fsSL "$url/AbcInequalityFieldsProved.solution.ndjson.zst" -o original.zst
+zstdcat original.zst | python3 "$AUDIT/export_graph.py"
+python3 "$AUDIT/closure.py"
+diff -u "$AUDIT/reach.tsv" reach.tsv
+diff -u "$AUDIT/paths.txt" paths.txt
+cmp <(gzip -dc "$AUDIT/proof-graph.jsonl.gz") <(gzip -dc proof-graph.jsonl.gz)
+```
+
+Keep Python assertions enabled. The parser requires the uncompressed SHA-256 `c9fc3e0c19eb3a9f962b886ef748be8f2022da2add65e78586f05ce7839048a3`. It checks the expression indices. The graph pass rejects unresolved and out-of-order block references and checks the expected paths. These scripts target this specific export format and digest.
+
+## A separate, scoped replay
+
+Run the following in the same working directory to retain exactly the three-root closure. This extra step keeps the full name and universe tables and remaps expression IDs in order. The selected constants and their types and values are unchanged. It leaves the final composition for the separate Lean file. Consult the build status for the run outcome.
+
+```bash
+zstdcat original.zst | python3 "$AUDIT/slice.py" | zstd -T1 -2 -q > slice.zst
+zstdcat slice.zst | RAYON_NUM_THREADS=2 nanoda_bin "$AUDIT/nanoda.json"
+```
+
+The checker here is the Linux x86-64 binary shipped with Lean 4.36.0, SHA-256 `8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8`. The source project itself uses Lean 4.34.1.

@@ -1,8 +1,8 @@
 # Local verification status
 
-2026-12-31 18:27 UTC
+2026-12-31 18:32 UTC
 
-**185 of 1707 project modules** have local compiled outputs in the existence import graph. This count excludes Mathlib. A compiled module may contain unused declarations.
+**204 of 1707 project modules** have local compiled outputs in the existence import graph. This count excludes Mathlib. A compiled module may contain unused declarations.
 
 | Milestone | Local output |
 |---|---|
@@ -15,6 +15,8 @@
 | P.M30167 · Frobenius replacement | pending |
 
 The local source build is in progress. The separate existence theorem and its axiom report are pending. The archive checks, module inventory and finite Python controls passed.
+
+The [export scan](Export.md) found 95,439 blocks in the three-root closure and exactly three axioms. This is a dependency check on the original MIT export.
 
 Errors observed in the running build log so far: 0.
 
