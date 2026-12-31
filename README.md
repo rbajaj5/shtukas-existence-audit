@@ -2,7 +2,7 @@
 
 **Working audit, 31 December 2026.** [Build status](STATUS.md) · [Exact Lean source](Source.md) · [Proof graph](Export.md) · [Tensor argument](Flat.md) · [Heights](Heights.md) · [Frobenius](Frobenius.md) · [Finite comparisons](COMPARISON.md)
 
-The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports. **Local replay passed.** Nanoda checked [98,372 declarations](nanoda.log) and then [98,373 including the isolated existence proof](existence.log). Only `propext`, `Classical.choice` and `Quot.sound` were permitted. The independent source rebuild is partial.
+The [ULAM paper](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=23) reports Theorems 8.7 and 5.6 from Lean. The source below is **project 13 as released on 12 December**, from the [14 original archives](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/d4095ece07abc1a29b3b774a14932f72dc158b13/original). The [MIT original-release logs](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/) are external evidence. All 14 archive hashes match. The local source inventory contains 1,707 modules in the union of the three imports needed to isolate existence. The import graph includes unused imports. **Local replay passed.** Nanoda checked [98,372 declarations](nanoda.log) and then [98,373 including the isolated existence proof](existence.log). Only `propext`, `Classical.choice` and `Quot.sound` were permitted. Lean 4.34.1 also rebuilt the [original lower bound](bound.log) from source. The three-root rebuild is partial.
 
 ## Findings
 
@@ -47,6 +47,8 @@ From this directory run `python3 compare.py | diff -u compare.txt -`. From a cle
 python3 "$AUDIT/inventory.py" reproduced
 diff -u "$AUDIT/modules.tsv" reproduced/modules.tsv
 lake exe cache get
+lake build +P.M91195
+lake env lean "$AUDIT/Bound.lean"
 lake build +P.M14770 +P.M27266 +P.M30167
 lake env lean "$AUDIT/Lower.lean"
 lake env lean "$AUDIT/Audit.lean"

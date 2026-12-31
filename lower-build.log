@@ -1,0 +1,1208 @@
+✔ [8923/9960] Built Q.M04127 (5.2s)
+✔ [8924/9960] Built Q.M15940 (6.1s)
+✔ [8925/9960] Built Q.M19235 (9.5s)
+⚠ [8926/9960] Built Q.M65999 (16s)
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [8927/9960] Built Q.M94296 (20s)
+✔ [8928/9960] Built P.M21827 (25s)
+✔ [8929/9960] Built P.M59466 (19s)
+✔ [8930/9960] Built P.M19226 (24s)
+✔ [8931/9960] Built P.M17866 (15s)
+✔ [8932/9960] Built P.M99453 (10s)
+✔ [8933/9960] Built P.M39212 (9.4s)
+✔ [8934/9960] Built P.M15486 (12s)
+✔ [8935/9960] Built P.M26866 (11s)
+✔ [8936/9960] Built P.M81288 (13s)
+✔ [8937/9960] Built P.M81645 (8.7s)
+✔ [8938/9960] Built P.M55032 (9.1s)
+✔ [8939/9960] Built P.M10944 (10s)
+⚠ [8940/9960] Built Q.M96161 (50s)
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+✔ [8941/9960] Built P.M66885 (9.5s)
+✔ [8942/9960] Built P.M49038 (6.8s)
+✔ [8943/9960] Built P.M01774 (6.9s)
+✔ [8944/9960] Built P.M07698 (7.9s)
+✔ [8945/9960] Built P.M39168 (9.2s)
+✔ [8946/9960] Built P.M55535 (11s)
+✔ [8947/9960] Built P.M56888 (10s)
+✔ [8948/9960] Built P.M78890 (10s)
+✔ [8949/9960] Built P.M01480 (13s)
+✔ [8950/9960] Built P.M64137 (8.4s)
+✔ [8951/9960] Built P.M75145 (5.7s)
+✔ [8952/9960] Built P.M63189 (11s)
+✔ [8953/9960] Built P.M13674 (7.1s)
+✔ [8954/9960] Built P.M61121 (10s)
+✔ [8955/9960] Built P.M46146 (10s)
+✔ [8956/9960] Built P.M82397 (9.3s)
+✔ [8957/9960] Built P.M64343 (7.5s)
+✔ [8958/9960] Built P.M96915 (7.0s)
+✔ [8959/9960] Built P.M52418 (10s)
+✔ [8960/9964] Built P.M01175 (5.7s)
+✔ [8961/9965] Built P.M54777 (7.7s)
+⚠ [8962/9965] Built Q.M17382 (2.2s)
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [8963/9965] Built P.M44698 (4.8s)
+✔ [8964/9965] Built P.M64373 (7.8s)
+✔ [8965/9965] Built P.M95557 (6.5s)
+⚠ [8966/9965] Built Q.M38425 (5.9s)
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+✔ [8967/9965] Built Q.M32042 (6.7s)
+✔ [8968/9965] Built P.M32970 (9.4s)
+✔ [8969/9965] Built P.M20111 (8.0s)
+✔ [8970/9965] Built P.M52947 (11s)
+✔ [8971/9965] Built P.M88711 (7.6s)
+✔ [8972/9965] Built P.M60324 (7.3s)
+✔ [8973/9965] Built P.M81099 (14s)
+✔ [8974/9965] Built P.M09626 (8.8s)
+✔ [8975/9966] Built P.M52437 (7.1s)
+✔ [8976/9966] Built P.M53102 (8.1s)
+✔ [8977/9968] Built P.M99147 (8.4s)
+✔ [8978/9968] Built P.M20270 (6.1s)
+✔ [8979/9968] Built P.M68907 (6.2s)
+✔ [8980/9968] Built Q.M82482 (2.2s)
+✔ [8981/9968] Built P.M05623 (7.7s)
+✔ [8982/9968] Built P.M49428 (9.2s)
+✔ [8983/9968] Built Q.M29380 (3.3s)
+✔ [8984/9968] Built P.M27586 (7.4s)
+✔ [8985/9968] Built Q.M72748 (3.7s)
+✔ [8986/9977] Built P.M56010 (8.3s)
+✔ [8987/9978] Built P.M52415 (8.4s)
+✔ [8988/9978] Built P.M63154 (9.0s)
+✔ [8989/9978] Built P.M95262 (6.5s)
+⚠ [8990/9978] Built Q.M18194 (8.5s)
+warning: src/Q/M18194.lean:28:23: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
+warning: src/Q/M18194.lean:60:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:62:79: This simp argument is unused:
+  coeff_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:128:15: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: src/Q/M18194.lean:175:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: src/Q/M18194.lean:191:42: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:194:28: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:252:62: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:64: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:252:70: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M18194.lean:260:57: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum, Nat.cast_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Q/M18194.lean:302:72: `MvPolynomial.mem_vars` has been deprecated: Use `MvPolynomial.mem_vars_iff_mem_support` instead
+warning: src/Q/M18194.lean:306:43: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.weight_apply, Finsupp.sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8991/9978] Built P.M50206 (6.1s)
+✔ [8992/9978] Built P.M81685 (6.4s)
+✔ [8993/9981] Built Q.M51274 (3.2s)
+✔ [8994/9981] Built P.M62246 (8.3s)
+✔ [8995/9981] Built Q.M50374 (2.9s)
+✔ [8996/9981] Built P.M28492 (10s)
+✔ [8997/9981] Built P.M08252 (9.1s)
+✔ [8998/9981] Built P.M42488 (9.6s)
+✔ [8999/9981] Built P.M80787 (9.8s)
+✔ [9000/9981] Built P.M24896 (7.9s)
+✔ [9001/9981] Built P.M15065 (14s)
+⚠ [9002/9981] Built Q.M31110 (15s)
+warning: src/Q/M31110.lean:165:14: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/Q/M31110.lean:273:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M31110.lean:282:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9003/9981] Built P.M29834 (8.1s)
+✔ [9004/9981] Built P.M54542 (9.7s)
+✔ [9005/9981] Built Q.M38184 (2.3s)
+✔ [9006/9981] Built Q.M01956 (2.2s)
+✔ [9007/9981] Built Q.M46942 (3.4s)
+✔ [9008/9981] Built P.M70840 (17s)
+✔ [9009/9981] Built Q.M79276 (6.9s)
+✔ [9010/9981] Built P.M74361 (15s)
+✔ [9011/9981] Built P.M08261 (7.7s)
+✔ [9012/9981] Built P.M97898 (10s)
+✔ [9013/9981] Built P.M27062 (10s)
+✔ [9014/9981] Built P.M70436 (8.7s)
+✔ [9015/9981] Built P.M77540 (9.8s)
+✔ [9016/9981] Built P.M41742 (10s)
+✔ [9017/9981] Built P.M47759 (8.4s)
+✔ [9018/9981] Built P.M03434 (8.6s)
+✔ [9019/9981] Built P.M00948 (11s)
+✔ [9020/9981] Built P.M12098 (12s)
+✔ [9021/9981] Built P.M72098 (15s)
+✔ [9022/9981] Built P.M56427 (16s)
+✔ [9023/9981] Built P.M33202 (14s)
+✔ [9024/9981] Built P.M06216 (17s)
+⚠ [9025/9981] Built Q.M54411 (13s)
+warning: src/Q/M54411.lean:22:59: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:26:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:28:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:41:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:42:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:45:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:45:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:46:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:46:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:47:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:47:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M54411.lean:52:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M54411.lean:115:0: automatically included section variable(s) unused in theorem `w548559.w265716.toR`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M54411.lean:120:0: automatically included section variable(s) unused in theorem `w548559.w790130.toI`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9026/9981] Built P.M92571 (7.9s)
+✔ [9027/9982] Built Q.M67946 (3.5s)
+⚠ [9028/9982] Built Q.M97701 (10s)
+warning: src/Q/M97701.lean:14:0: automatically included section variable(s) unused in theorem `w548559.w695311`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M97701.lean:47:0: automatically included section variable(s) unused in theorem `w548559.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9029/9982] Built Q.M05996 (4.0s)
+✔ [9030/9982] Built P.M08623 (8.7s)
+⚠ [9031/9982] Built Q.M87013 (13s)
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9032/9982] Built P.M39137 (18s)
+✔ [9033/9982] Built P.M31575 (35s)
+✔ [9034/9982] Built P.M41642 (14s)
+✔ [9035/9982] Built P.M36969 (15s)
+✔ [9036/9982] Built Q.M15507 (7.0s)
+⚠ [9037/9982] Built P.M60539 (11s)
+warning: src/P/M60539.lean:51:13: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/P/M60539.lean:52:49: This simp argument is unused:
+  v695908
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.inf_insert, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/P/M60539.lean:128:21: This simp argument is unused:
+  w237600
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9038/9984] Built P.M11853 (11s)
+✔ [9039/9984] Built P.M99580 (11s)
+⚠ [9040/9984] Built P.M19394 (13s)
+warning: src/P/M19394.lean:70:0: automatically included section variable(s) unused in theorem `w357961.v747052.w442151`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M19394.lean:101:36: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9041/9984] Built Q.M04138 (2.8s)
+✔ [9042/9986] Built P.M16536 (15s)
+⚠ [9043/9986] Built Q.M49307 (6.0s)
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+✔ [9044/9986] Built P.M16174 (7.5s)
+✔ [9045/9986] Built P.M36453 (12s)
+✔ [9046/9986] Built P.M59505 (13s)
+✔ [9047/9986] Built P.M84607 (10s)
+✔ [9048/9986] Built Q.M10576 (4.5s)
+✔ [9049/9986] Built P.M14327 (12s)
+⚠ [9050/9986] Built P.M03765 (10s)
+warning: src/P/M03765.lean:53:13: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead
+warning: src/P/M03765.lean:69:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9051/9986] Built Q.M09019 (8.7s)
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9052/9988] Built P.M93497 (10s)
+✔ [9053/9988] Built P.M87624 (22s)
+✔ [9054/9988] Built P.M14500 (12s)
+✔ [9055/9988] Built P.M49636 (9.7s)
+✔ [9056/9988] Built P.M87619 (10s)
+✔ [9057/9988] Built P.M62496 (18s)
+✔ [9058/9988] Built P.M19928 (10s)
+✔ [9059/9988] Built Q.M58372 (8.9s)
+✔ [9060/9988] Built P.M31031 (9.0s)
+✔ [9061/9988] Built P.M51352 (19s)
+✔ [9062/9988] Built P.M08834 (10s)
+✔ [9063/9988] Built P.M58648 (17s)
+✔ [9064/9988] Built P.M50574 (22s)
+✔ [9065/9991] Built P.M17783 (14s)
+⚠ [9066/9991] Built Q.M04940 (18s)
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+✔ [9067/9991] Built P.M59446 (15s)
+✔ [9068/9991] Built P.M26744 (15s)
+✔ [9069/9991] Built P.M98918 (38s)
+✔ [9070/9991] Built P.M81603 (18s)
+✔ [9071/9992] Built P.M16947 (17s)
+✔ [9072/9992] Built P.M74047 (16s)
+✔ [9073/9992] Built P.M54974 (21s)
+✔ [9074/9992] Built P.M44549 (14s)
+✔ [9075/9992] Built P.M71159 (14s)
+✔ [9076/9992] Built P.M96151 (18s)
+✔ [9077/9992] Built P.M19347 (17s)
+✔ [9078/9992] Built Q.M11302 (8.3s)
+✔ [9079/9992] Built P.M53316 (16s)
+✔ [9080/9992] Built P.M14695 (14s)
+✔ [9081/9992] Built P.M00392 (14s)
+✔ [9082/9992] Built P.M73108 (15s)
+✔ [9083/9992] Built P.M25589 (15s)
+⚠ [9084/9992] Built P.M44118 (23s)
+warning: src/P/M44118.lean:48:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w323136`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9085/9992] Built P.M02502 (18s)
+✔ [9086/9992] Built P.M60512 (23s)
+⚠ [9087/9992] Built P.M77116 (19s)
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+✔ [9088/9992] Built Q.M59716 (11s)
+✔ [9089/9992] Built P.M18389 (28s)
+✔ [9090/9992] Built P.M89110 (17s)
+✔ [9091/9992] Built P.M54279 (30s)
+✔ [9092/9992] Built P.M50631 (39s)
+✔ [9093/9992] Built P.M48127 (24s)
+⚠ [9094/9992] Built P.M28137 (34s)
+warning: src/P/M28137.lean:51:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w763942`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:90:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w606670`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:91:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w516864`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:92:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w910113`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:93:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w230301`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:94:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w423200`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:197:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w162881`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:202:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w290997`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:205:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w270185`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:286:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w278581`:
+  [Fact (Nat.Prime p)]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:314:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w651624`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:345:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w566167`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:369:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w073237`:
+  [Fact (Nat.Prime p)]
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M28137.lean:371:0: automatically included section variable(s) unused in theorem `w357961.w560388.w846893.w125098`:
+  [Fact (Nat.Prime p)]
+  [Finite ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [Finite ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9095/9992] Built P.M11502 (31s)
+✔ [9096/9992] Built P.M95757 (31s)
+⚠ [9097/9992] Built Q.M76212 (36s)
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9098/9992] Built P.M14130 (38s)
+✔ [9099/9995] Built P.M09709 (19s)
+✔ [9100/9995] Built P.M56139 (25s)
+✔ [9101/10000] Built P.M16380 (14s)
+✔ [9102/10000] Built P.M68011 (19s)
+✔ [9103/10000] Built P.M16301 (37s)
+✔ [9104/10000] Built P.M81871 (36s)
+✔ [9105/10001] Built P.M48715 (40s)
+✔ [9106/10001] Built P.M83253 (39s)
+✔ [9107/10001] Built Q.M64183 (34s)
+✔ [9108/10005] Built P.M96164 (71s)
+✔ [9109/10005] Built P.M41972 (71s)
+✔ [9110/10005] Built P.M62385 (71s)
+✔ [9111/10006] Built P.M02727 (106s)
+⚠ [9112/10006] Built P.M25273 (73s)
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [9113/10006] Built Q.M96863 (6.8s)
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [9114/10006] Built P.M80258 (83s)
+warning: src/P/M80258.lean:19:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: src/P/M80258.lean:21:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9115/10006] Built P.M76425 (151s)
+✔ [9116/10006] Built P.M21505 (84s)
+✔ [9117/10006] Built P.M02841 (84s)
+✔ [9118/10006] Built P.M42112 (95s)
+⚠ [9119/10006] Built Q.M84779 (12s)
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9120/10006] Built P.M64211 (125s)
+✔ [9121/10009] Built P.M45841 (68s)
+✔ [9122/10009] Built P.M33696 (68s)
+✔ [9123/10009] Built P.M73922 (70s)
+✔ [9124/10009] Built P.M53332 (45s)
+✔ [9125/10009] Built P.M24591 (84s)
+✔ [9126/10009] Built P.M79233 (82s)
+⚠ [8924/9013] Replayed Q.M38425
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8934/9013] Replayed Q.M17382
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [8936/9013] Replayed Q.M87013
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8937/9122] Replayed Q.M96161
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8938/9122] Replayed Q.M65999
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8943/9122] Replayed Q.M49307
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8945/9122] Replayed Q.M09019
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8946/9122] Replayed Q.M04940
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+⚠ [8950/9122] Replayed Q.M76212
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8952/9122] Replayed Q.M96863
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8953/9122] Replayed Q.M84779
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8956/9216] Built Q.M11462 (14s)
+✔ [8957/9216] Built Q.M92097 (17s)
+✔ [8960/9219] Built P.M60759 (7.4s)
+⚠ [8962/9219] Replayed P.M77116
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8968/9224] Replayed P.M25273
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [8970/9224] Built Q.M63675 (41s)
+warning: src/Q/M63675.lean:12:0: automatically included section variable(s) unused in theorem `w983227.v027222`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8924/8942] Replayed Q.M38425
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8934/9026] Replayed Q.M17382
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [8936/9026] Replayed Q.M87013
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8937/9026] Replayed Q.M96161
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8938/9026] Replayed Q.M65999
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8946/9106] Replayed P.M77116
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8948/9106] Replayed P.M25273
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [8956/9106] Replayed Q.M49307
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8958/9106] Replayed Q.M09019
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8959/9106] Replayed Q.M04940
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+⚠ [8963/9106] Replayed Q.M76212
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8965/9106] Replayed Q.M96863
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8966/9106] Replayed Q.M84779
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8968/9106] Replayed Q.M63675
+warning: src/Q/M63675.lean:12:0: automatically included section variable(s) unused in theorem `w983227.v027222`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8969/9106] Built P.M18493 (20s)
+✔ [8970/9106] Built P.M85748 (22s)
+✔ [8971/9106] Built P.M41147 (8.5s)
+✔ [8973/9106] Built P.M55494 (10s)
+✔ [8974/9106] Built P.M71847 (10s)
+✔ [8975/9110] Built P.M94825 (9.0s)
+✔ [8976/9110] Built P.M42219 (14s)
+⚠ [8977/9110] Built P.M56743 (17s)
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+✔ [8978/9110] Built P.M76981 (13s)
+✔ [8979/9137] Built P.M55284 (13s)
+✔ [8980/9181] Built P.M06569 (6.7s)
+⚠ [8981/9181] Built P.M76094 (8.9s)
+warning: src/P/M76094.lean:183:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [8982/9181] Built P.M17606 (5.2s)
+✔ [8983/9181] Built P.M64375 (6.8s)
+✔ [8984/9181] Built P.M12343 (7.8s)
+✔ [8985/9181] Built P.M83122 (11s)
+✔ [8986/9181] Built P.M65946 (10s)
+⚠ [8987/9181] Built P.M78752 (14s)
+warning: src/P/M78752.lean:47:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M78752.lean:47:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [8988/9183] Built P.M59936 (10s)
+✔ [8989/9184] Built P.M82827 (7.0s)
+✔ [8990/9184] Built P.M08877 (18s)
+✔ [8991/9184] Built P.M05497 (13s)
+✔ [8992/9184] Built P.M72641 (15s)
+⚠ [8993/9184] Built P.M77173 (23s)
+warning: src/P/M77173.lean:145:115: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+✔ [8994/9184] Built P.M52794 (17s)
+⚠ [8995/9184] Built P.M27676 (19s)
+warning: src/P/M27676.lean:220:88: This simp argument is unused:
+  Nat.succ_le_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [m, o.le, o, o.not_ge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8996/9186] Built P.M96772 (8.3s)
+✔ [8997/9186] Built P.M87689 (6.7s)
+✔ [8998/9186] Built P.M69513 (12s)
+✔ [8999/9186] Built P.M00904 (9.4s)
+⚠ [9000/9186] Built P.M29512 (10s)
+warning: src/P/M29512.lean:119:43: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M29512.lean:145:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/P/M29512.lean:174:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M29512.lean:193:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:207:65: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9001/9186] Built P.M32581 (9.3s)
+warning: src/P/M32581.lean:109:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M32581.lean:109:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9002/9186] Built P.M08076 (14s)
+✔ [9003/9186] Built P.M87538 (10s)
+⚠ [8924/8968] Replayed Q.M38425
+warning: src/Q/M38425.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8934/8968] Replayed Q.M17382
+warning: src/Q/M17382.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [8936/8968] Replayed Q.M87013
+warning: src/Q/M87013.lean:75:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/Q/M87013.lean:78:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8937/9160] Replayed Q.M96161
+warning: src/Q/M96161.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M96161.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: src/Q/M96161.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: src/Q/M96161.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: src/Q/M96161.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/Q/M96161.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8938/9160] Replayed Q.M65999
+warning: src/Q/M65999.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8943/9160] Replayed Q.M49307
+warning: src/Q/M49307.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/Q/M49307.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/Q/M49307.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8945/9160] Replayed Q.M09019
+warning: src/Q/M09019.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8946/9160] Replayed Q.M04940
+warning: src/Q/M04940.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: src/Q/M04940.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+⚠ [8950/9160] Replayed Q.M76212
+warning: src/Q/M76212.lean:225:22: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w165290] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8952/9160] Replayed Q.M96863
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w674330` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: src/Q/M96863.lean:21:11: Definition `w983227.Val.w399631` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [8953/9160] Replayed Q.M84779
+warning: src/Q/M84779.lean:18:0: automatically included section variable(s) unused in theorem `w983227.w860225`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Q/M84779.lean:20:0: automatically included section variable(s) unused in theorem `w983227.w165958`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8955/9160] Replayed Q.M63675
+warning: src/Q/M63675.lean:12:0: automatically included section variable(s) unused in theorem `w983227.v027222`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8965/9265] Built P.M37214 (13s)
+✔ [8967/9265] Built P.M38461 (15s)
+✔ [8968/9265] Built P.M44361 (15s)
+✔ [8970/9265] Built P.M07064 (22s)
+✔ [8971/9265] Built P.M84849 (8.7s)
+✔ [8972/9265] Built P.M22871 (12s)
+✔ [8974/9265] Built P.M64017 (12s)
+⚠ [8975/9265] Replayed P.M77116
+warning: src/P/M77116.lean:21:11: Definition `w357961.v810778.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+✔ [8981/9265] Built P.M36926 (7.2s)
+⚠ [8982/9265] Replayed P.M25273
+warning: src/P/M25273.lean:201:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M25273.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [8985/9265] Replayed P.M56743
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: src/P/M56743.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M56743.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8986/9265] Replayed P.M76094
+warning: src/P/M76094.lean:183:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8993/9265] Replayed P.M32581
+warning: src/P/M32581.lean:109:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M32581.lean:109:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8996/9265] Replayed P.M29512
+warning: src/P/M29512.lean:119:43: `if_true` has been deprecated: Use `ite_true` instead
+warning: src/P/M29512.lean:145:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: src/P/M29512.lean:174:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M29512.lean:193:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:201:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M29512.lean:207:65: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8999/9265] Replayed P.M78752
+warning: src/P/M78752.lean:47:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M78752.lean:47:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [9002/9265] Replayed P.M27676
+warning: src/P/M27676.lean:220:88: This simp argument is unused:
+  Nat.succ_le_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [m, o.le, o, o.not_ge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9005/9265] Replayed P.M77173
+warning: src/P/M77173.lean:145:115: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+✔ [9015/9265] Built P.M69735 (9.1s)
+✔ [9016/9265] Built P.M75689 (11s)
+✔ [9017/9265] Built P.M03059 (9.5s)
+✔ [9018/9265] Built P.M88508 (8.4s)
+✔ [9019/9265] Built P.M57404 (13s)
+✔ [9020/9265] Built P.M60289 (8.9s)
+✔ [9021/9265] Built P.M03968 (14s)
+✔ [9022/9265] Built P.M65418 (6.7s)
+✔ [9023/9265] Built P.M50238 (6.5s)
+✔ [9024/9265] Built P.M49778 (7.5s)
+✔ [9025/9265] Built P.M22201 (7.2s)
+✔ [9026/9265] Built P.M67552 (10s)
+✔ [9027/9265] Built P.M44891 (6.4s)
+✔ [9028/9265] Built P.M14232 (6.9s)
+✔ [9029/9265] Built P.M72781 (7.4s)
+✔ [9030/9265] Built P.M28709 (15s)
+✔ [9031/9265] Built P.M01060 (9.3s)
+✔ [9032/9265] Built P.M28635 (8.1s)
+✔ [9033/9265] Built P.M14223 (8.0s)
+✔ [9034/9265] Built P.M78957 (6.7s)
+✔ [9035/9265] Built P.M93163 (10s)
+✔ [9036/9265] Built P.M70154 (9.8s)
+✔ [9037/9265] Built P.M66534 (8.1s)
+✔ [9038/9265] Built P.M61141 (7.6s)
+✔ [9039/9265] Built P.M79427 (11s)
+✔ [9040/9265] Built P.M54149 (14s)
+✔ [9041/9265] Built P.M35346 (11s)
+✔ [9042/9265] Built P.M55625 (12s)
+✔ [9043/9265] Built P.M04763 (15s)
+⚠ [9044/9265] Built P.M53093 (17s)
+warning: src/P/M53093.lean:30:16: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M53093.lean:34:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [9045/9265] Built P.M61983 (6.1s)
+✔ [9046/9265] Built P.M52881 (8.0s)
+✔ [9047/9265] Built P.M16271 (6.4s)
+✔ [9048/9265] Built P.M76933 (7.5s)
+✔ [9049/9265] Built P.M33831 (6.7s)
+✔ [9050/9265] Built P.M80739 (8.5s)
+✔ [9051/9265] Built P.M17649 (7.0s)
+✔ [9052/9265] Built P.M07608 (6.8s)
+✔ [9053/9265] Built P.M64718 (8.8s)
+✔ [9054/9265] Built P.M13892 (6.1s)
+✔ [9055/9265] Built P.M74376 (6.8s)
+✔ [9056/9265] Built P.M71802 (8.6s)
+✔ [9057/9265] Built P.M83006 (13s)
+✔ [9058/9265] Built P.M27888 (8.0s)
+✔ [9059/9265] Built P.M25355 (8.9s)
+⚠ [9060/9265] Built P.M41421 (13s)
+warning: src/P/M41421.lean:87:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9061/9265] Built P.M07105 (14s)
+✔ [9062/9265] Built P.M84179 (13s)
+⚠ [9063/9265] Built P.M77604 (7.7s)
+warning: src/P/M77604.lean:30:49: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+✔ [9064/9265] Built P.M35571 (7.2s)
+✔ [9065/9265] Built P.M06369 (8.4s)
+✔ [9066/9265] Built P.M97308 (8.6s)
+⚠ [9067/9265] Built P.M44252 (16s)
+warning: src/P/M44252.lean:85:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:87:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:87:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:96:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:99:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M44252.lean:99:27: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:99:45: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: src/P/M44252.lean:100:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M44252.lean:100:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M44252.lean:199:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M44252.lean:203:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9068/9265] Built P.M64093 (6.3s)
+⚠ [9069/9265] Built P.M21355 (9.9s)
+warning: src/P/M21355.lean:68:42: `if_true` has been deprecated: Use `ite_true` instead
+✔ [9070/9265] Built P.M47381 (7.2s)
+✔ [9071/9265] Built P.M85688 (6.5s)
+✔ [9072/9265] Built P.M67856 (13s)
+✔ [9073/9265] Built P.M16048 (19s)
+✔ [9074/9265] Built P.M44042 (22s)
+✔ [9075/9265] Built P.M59532 (9.2s)
+✔ [9076/9265] Built P.M66888 (7.5s)
+✔ [9077/9265] Built P.M62709 (9.3s)
+✔ [9078/9265] Built P.M13393 (9.8s)
+✔ [9079/9265] Built P.M14670 (10s)
+✔ [9080/9265] Built P.M14297 (6.2s)
+✔ [9081/9265] Built P.M13801 (8.2s)
+✔ [9082/9265] Built P.M17755 (9.8s)
+✔ [9083/9265] Built P.M44394 (8.6s)
+✔ [9084/9265] Built P.M13128 (7.8s)
+✔ [9085/9265] Built P.M62638 (7.6s)
+✔ [9086/9265] Built P.M72448 (7.6s)
+✔ [9087/9265] Built P.M48296 (9.9s)
+✔ [9088/9265] Built P.M00506 (9.9s)
+✔ [9089/9265] Built P.M76089 (11s)
+✔ [9090/9265] Built P.M81659 (9.3s)
+✔ [9091/9265] Built P.M85880 (6.6s)
+✔ [9092/9265] Built P.M45888 (8.9s)
+✔ [9093/9265] Built P.M92676 (11s)
+✔ [9094/9265] Built P.M31369 (9.2s)
+✔ [9095/9265] Built P.M34873 (9.3s)
+✔ [9096/9265] Built P.M69753 (11s)
+✔ [9097/9265] Built P.M99455 (8.7s)
+✔ [9098/9265] Built P.M02262 (12s)
+✔ [9099/9265] Built P.M86212 (6.2s)
+✔ [9100/9265] Built P.M12642 (7.7s)
+✔ [9101/9265] Built P.M41801 (7.7s)
+✔ [9102/9265] Built P.M86327 (7.5s)
+✔ [9103/9265] Built P.M60486 (8.6s)
+✔ [9104/9265] Built P.M62579 (5.7s)
+✔ [9105/9265] Built P.M54500 (6.6s)
+✔ [9106/9265] Built P.M37047 (4.9s)
+✔ [9107/9265] Built P.M20026 (7.0s)
+⚠ [9108/9265] Built P.M48890 (7.7s)
+warning: src/P/M48890.lean:28:18: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: src/P/M48890.lean:80:98: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M48890.lean:96:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9109/9265] Built P.M42852 (6.7s)
+✔ [9110/9265] Built P.M29250 (7.4s)
+✔ [9111/9265] Built P.M29239 (10s)
+✔ [9112/9265] Built P.M80834 (8.7s)
+✔ [9113/9265] Built P.M61806 (18s)
+✔ [9114/9265] Built P.M72789 (9.0s)
+✔ [9115/9265] Built P.M29854 (7.4s)
+✔ [9116/9265] Built P.M43769 (7.9s)
+✔ [9117/9265] Built P.M19270 (5.8s)
+✔ [9118/9265] Built P.M59074 (8.2s)
+✔ [9119/9265] Built P.M82510 (13s)
+✔ [9120/9265] Built P.M75886 (14s)
+✔ [9121/9265] Built P.M60074 (16s)
+✔ [9122/9265] Built P.M29568 (8.2s)
+✔ [9123/9265] Built P.M72769 (19s)
+✔ [9124/9265] Built P.M46639 (6.0s)
+✔ [9125/9265] Built P.M61052 (7.4s)
+✔ [9126/9265] Built P.M00624 (6.6s)
+⚠ [9127/9265] Built P.M22577 (4.5s)
+warning: src/P/M22577.lean:27:0: automatically included section variable(s) unused in theorem `w357961.w080086.w707953`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:30:0: automatically included section variable(s) unused in theorem `w357961.w080086.w523517`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:41:0: automatically included section variable(s) unused in theorem `w357961.w080086.w421486`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/P/M22577.lean:42:12: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9128/9265] Built P.M17604 (5.4s)
+✔ [9129/9265] Built P.M39428 (7.3s)
+✔ [9130/9265] Built P.M42591 (6.9s)
+✔ [9131/9265] Built P.M93018 (7.3s)
+✔ [9132/9265] Built P.M59760 (9.9s)
+✔ [9133/9265] Built P.M60069 (12s)
+✔ [9134/9265] Built P.M89028 (8.5s)
+✔ [9135/9265] Built P.M44935 (10s)
+✔ [9136/9265] Built P.M00010 (6.7s)
+✔ [9137/9265] Built P.M58773 (8.4s)
+✔ [9138/9265] Built P.M61814 (5.7s)
+✔ [9139/9265] Built P.M51174 (5.9s)
+✔ [9140/9265] Built P.M57633 (6.4s)
+✔ [9141/9265] Built P.M46488 (6.7s)
+✔ [9142/9265] Built P.M83509 (6.9s)
+✔ [9143/9265] Built P.M93054 (19s)
+✔ [9144/9265] Built P.M27731 (7.1s)
+✔ [9145/9265] Built P.M57481 (8.6s)
+✔ [9146/9265] Built P.M09361 (7.8s)
+✔ [9147/9265] Built P.M88266 (6.2s)
+✔ [9148/9265] Built P.M48178 (5.7s)
+✔ [9149/9265] Built P.M83999 (5.6s)
+✔ [9150/9265] Built P.M22134 (7.8s)
+✔ [9151/9265] Built P.M29154 (10s)
+✔ [9152/9265] Built P.M22786 (12s)
+✔ [9153/9265] Built P.M00329 (5.8s)
+✔ [9154/9265] Built P.M26311 (10s)
+✔ [9155/9265] Built P.M07456 (5.0s)
+✔ [9156/9265] Built P.M62864 (13s)
+✔ [9157/9265] Built P.M16093 (6.0s)
+✔ [9158/9265] Built P.M21004 (18s)
+✔ [9159/9265] Built P.M76823 (11s)
+✔ [9160/9265] Built P.M87224 (7.1s)
+✔ [9161/9265] Built P.M59099 (11s)
+✔ [9162/9265] Built P.M36528 (8.6s)
+✔ [9163/9265] Built P.M50888 (12s)
+✔ [9164/9265] Built P.M22308 (9.9s)
+✔ [9165/9265] Built P.M91622 (14s)
+✔ [9166/9265] Built P.M44782 (16s)
+✔ [9167/9265] Built P.M13061 (7.2s)
+✔ [9168/9265] Built P.M30538 (7.1s)
+✔ [9169/9265] Built P.M43962 (10s)
+✔ [9170/9265] Built P.M15553 (7.0s)
+✔ [9171/9265] Built P.M72975 (10s)
+✔ [9172/9265] Built P.M18208 (8.8s)
+✔ [9173/9265] Built P.M84683 (10s)
+✔ [9174/9265] Built P.M21893 (6.4s)
+✔ [9175/9265] Built P.M14036 (15s)
+✔ [9176/9265] Built P.M43272 (7.1s)
+✔ [9177/9265] Built P.M22174 (6.9s)
+✔ [9178/9265] Built P.M53543 (8.1s)
+✔ [9179/9265] Built P.M72843 (8.2s)
+✔ [9180/9265] Built P.M63361 (4.9s)
+✔ [9181/9265] Built P.M02548 (7.9s)
+✔ [9182/9265] Built P.M12252 (7.3s)
+✔ [9183/9265] Built P.M32845 (5.3s)
+✔ [9184/9265] Built P.M15760 (8.3s)
+✔ [9185/9265] Built P.M69465 (6.0s)
+✔ [9186/9265] Built P.M78704 (8.9s)
+✔ [9187/9265] Built P.M41036 (7.3s)
+✔ [9188/9265] Built P.M40126 (20s)
+✔ [9189/9265] Built P.M78498 (5.8s)
+✔ [9190/9265] Built P.M07977 (8.1s)
+⚠ [9191/9265] Built P.M61698 (8.0s)
+warning: src/P/M61698.lean:83:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M61698.lean:99:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9192/9265] Built P.M82024 (14s)
+✔ [9193/9265] Built P.M19399 (7.7s)
+✔ [9194/9265] Built P.M64527 (6.8s)
+✔ [9195/9265] Built P.M76207 (12s)
+✔ [9196/9265] Built P.M92213 (9.8s)
+✔ [9197/9265] Built P.M92246 (10s)
+✔ [9198/9265] Built P.M73617 (7.8s)
+✔ [9199/9265] Built P.M89967 (13s)
+✔ [9200/9265] Built P.M16933 (7.3s)
+✔ [9201/9265] Built P.M49497 (13s)
+✔ [9202/9265] Built P.M37296 (7.8s)
+✔ [9203/9265] Built P.M75134 (12s)
+✔ [9204/9265] Built P.M14917 (6.7s)
+✔ [9205/9265] Built P.M23293 (8.9s)
+✔ [9206/9265] Built P.M36468 (7.5s)
+✔ [9207/9265] Built P.M86632 (8.8s)
+✔ [9208/9265] Built P.M76830 (9.6s)
+✔ [9209/9265] Built P.M44056 (8.7s)
+✔ [9210/9265] Built P.M46599 (7.6s)
+✔ [9211/9265] Built P.M33103 (12s)
+✔ [9212/9265] Built P.M43738 (7.8s)
+✔ [9213/9265] Built P.M84920 (6.3s)
+✔ [9214/9265] Built P.M30376 (6.2s)
+✔ [9215/9265] Built P.M16704 (6.6s)
+✔ [9216/9265] Built P.M55193 (7.8s)
+✔ [9217/9265] Built P.M17570 (15s)
+✔ [9218/9265] Built P.M59966 (8.1s)
+✔ [9219/9265] Built P.M99419 (7.5s)
+✔ [9220/9265] Built P.M37345 (7.7s)
+✔ [9221/9265] Built P.M58545 (12s)
+✔ [9222/9265] Built P.M50767 (7.9s)
+✔ [9223/9265] Built P.M38536 (26s)
+✔ [9224/9265] Built P.M08845 (10s)
+✔ [9225/9265] Built P.M76314 (7.7s)
+✔ [9226/9265] Built P.M14700 (15s)
+✔ [9227/9265] Built P.M28351 (5.6s)
+✔ [9228/9265] Built P.M66759 (7.0s)
+✔ [9229/9265] Built P.M54787 (9.1s)
+✔ [9230/9265] Built P.M26444 (10s)
+✔ [9231/9265] Built P.M97024 (5.2s)
+✔ [9232/9265] Built P.M23871 (8.2s)
+✔ [9233/9265] Built P.M61990 (8.9s)
+✔ [9234/9265] Built P.M45687 (7.2s)
+✔ [9235/9265] Built P.M63457 (16s)
+✔ [9236/9265] Built P.M25109 (6.8s)
+✔ [9237/9265] Built P.M13608 (8.2s)
+✔ [9238/9265] Built P.M77574 (10s)
+✔ [9239/9265] Built P.M09849 (19s)
+✔ [9240/9265] Built P.M31428 (9.6s)
+✔ [9241/9265] Built P.M44256 (6.0s)
+✔ [9242/9265] Built P.M33568 (12s)
+✔ [9243/9265] Built P.M04558 (7.9s)
+✔ [9244/9265] Built P.M77479 (10s)
+✔ [9245/9265] Built P.M33897 (8.3s)
+✔ [9246/9265] Built P.M60497 (8.4s)
+✔ [9247/9265] Built P.M57599 (8.2s)
+✔ [9248/9265] Built P.M90471 (7.6s)
+✔ [9249/9265] Built P.M61071 (8.3s)
+✔ [9250/9265] Built P.M71124 (17s)
+✔ [9251/9265] Built P.M98439 (6.0s)
+✔ [9252/9265] Built P.M19861 (14s)
+✔ [9253/9265] Built P.M33067 (6.1s)
+✔ [9254/9265] Built P.M37059 (6.8s)
+✔ [9255/9265] Built P.M04637 (6.6s)
+✔ [9256/9265] Built P.M20205 (17s)
+✔ [9257/9265] Built P.M18624 (19s)
+✔ [9258/9265] Built P.M38830 (16s)
+✔ [9259/9265] Built P.M55487 (19s)
+✔ [9260/9265] Built P.M71162 (32s)
+✔ [9261/9265] Built P.M61378 (23s)
+✔ [9262/9265] Built P.M44470 (4.4s)
+⚠ [9263/9265] Built P.M89301 (13s)
+warning: src/P/M89301.lean:26:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:26:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M89301.lean:32:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:32:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: src/P/M89301.lean:32:75: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: src/P/M89301.lean:103:103: exponent 1020 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [9264/9265] Built P.M22157 (16s)
+warning: src/P/M22157.lean:48:4: exponent 1030 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [9265/9265] Built P.M91195 (4.2s)
+Build completed successfully (9265 jobs).

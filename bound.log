@@ -1,0 +1,7 @@
+theorem w357961.v810778.w423685 : w026558 :=
+Classical.byContradiction fun h => v810778.v211985 (v816579.w091369 h) (v816579.w761452 h)
+'w357961.v816579.w091369' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v816579.w761452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v810778.v211985' depends on axioms: [propext, Classical.choice, Quot.sound]
+'w357961.v810778.w423685' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.exact_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

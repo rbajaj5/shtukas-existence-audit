@@ -41,7 +41,7 @@ A single legal term at $p=h=0$ can already give $[x_0=x_3][x_1=x_2]$ by copying 
 
 ## Where the contradiction occurs
 
-The proof at M91195 lines 10–11 is exactly
+[Lean output](bound.log) confirms that the proof at M91195 lines 10–11 is exactly
 
 ```lean
 theorem w423685 : w026558 :=

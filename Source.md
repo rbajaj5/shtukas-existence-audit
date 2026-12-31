@@ -70,3 +70,11 @@ lake --packages=local.json env lean "$AUDIT/Audit.lean"
 ```
 
 The old [build log](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/logs/build.log) and [axiom output](https://math.mit.edu/~drew/alpoge-anon-claude/release/project-13/logs/axioms.log) are external checks on the full project. MIT's two axiom queries name later theorems. This audit uses the exported subgraph for finer resolution.
+
+### Source check of the lower bound
+
+[Local compilation log](lower-build.log) · [Proof body and axioms](bound.log)
+
+The final build of `+P.M91195` succeeded after 9,265 Lake jobs including cached dependencies. Its local import closure has 342 project modules. The log is cumulative over incremental attempts, including earlier work toward the three roots. There are linter and exponent-evaluation warnings. The warning about an expression exceeding the evaluation threshold concerns simplification, and the file completed successfully. The command `import all P.M91195` in [Bound.lean](Bound.lean) makes the opaque proof body available for printing.
+
+The displayed term uses the two consequences of failure and the incompatibility lemma exactly as in the source. Lean also checked the conclusion after unfolding the quantifiers in `w026558`. All five printed axiom reports, including the expanded check and the three underlying lemmas, contain only `propext`, `Classical.choice` and `Quot.sound`. This confirms the release's formal claim. The independent rank argument in [Flat.md](Flat.md) covers common splits. Its separate bounds for two cuts do not prove the mixed-split result.

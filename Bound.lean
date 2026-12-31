@@ -1,5 +1,5 @@
 module
-import P.M91195
+import all P.M91195
 
 open w357961
 #print w357961.v810778.w423685
